@@ -22,7 +22,7 @@
         "language": "eng",
         "definition": "textspeak for **maı** **jí** **súq** (ily)",
         "notes": "",
-        "gloss": "",
+        "gloss": "ily",
         "author": "evie",
         "date": "2024-01-15T07:29:15.968Z",
         "score": 4
@@ -112,7 +112,7 @@
         "language": "eng",
         "definition": "Where?",
         "notes": "",
-        "gloss": "",
+        "gloss": "where?",
         "author": "Laqme",
         "date": "2024-06-07T22:30:39.469Z",
         "score": 2
@@ -172,39 +172,9 @@
         "language": "eng",
         "definition": "▯ is a tram car.",
         "notes": "",
-        "gloss": "",
+        "gloss": "tram car",
         "author": "Laqme",
         "date": "2025-01-28T18:34:34.242Z",
-        "score": 2
-      }
-    ]
-  },
-  {
-    "toaq": "jị̂aq-",
-    "discriminator": "",
-    "is_a_lemma": false,
-    "is_official": false,
-    "officialized": false,
-    "type": "prefix",
-    "frame": "",
-    "distribution": "",
-    "pronominal_class": "",
-    "subject": "",
-    "examples": [],
-    "etymology": "",
-    "etymological_notes": "",
-    "sememe": "",
-    "synonyms": [],
-    "definition_type": "informal",
-    "translations": [
-      {
-        "id": "4sopBa3KO",
-        "language": "eng",
-        "definition": "turn a modality into a complementizer adjoining to a noun phrase to resolve its referents to the possible-worlds predicated by the complementizer clause",
-        "notes": "",
-        "gloss": "",
-        "author": "uakci",
-        "date": "2025-11-28T11:55:00.590Z",
         "score": 2
       }
     ]
@@ -232,7 +202,7 @@
         "language": "eng",
         "definition": "Welcome!",
         "notes": "",
-        "gloss": "",
+        "gloss": "Welcome",
         "author": "Ilmen",
         "date": "2018-10-01T19:13:05.000Z",
         "score": 1
@@ -262,7 +232,7 @@
         "language": "eng",
         "definition": "▯ are all the same thing.",
         "notes": "",
-        "gloss": "",
+        "gloss": "the same",
         "author": "Laqme",
         "date": "2018-12-08T16:31:48.000Z",
         "score": 1
@@ -292,7 +262,7 @@
         "language": "eng",
         "definition": "▯ pays oneself to ▯ for satisfying property ▯",
         "notes": "",
-        "gloss": "",
+        "gloss": "pay oneself",
         "author": "niucuq",
         "date": "2019-02-16T01:51:41.000Z",
         "score": 1
@@ -322,7 +292,7 @@
         "language": "eng",
         "definition": "▯ performs cunnilingus on ▯.",
         "notes": "",
-        "gloss": "",
+        "gloss": "cunnilingus",
         "author": "Hoemai",
         "date": "2019-04-12T21:54:09.000Z",
         "score": 1
@@ -352,7 +322,7 @@
         "language": "eng",
         "definition": "▯ are all different in property ▯ (2-ary); ▯ are fully-characterized by what they ▯",
         "notes": "",
-        "gloss": "",
+        "gloss": "differ",
         "author": "fagri",
         "date": "2019-12-28T23:38:59.043Z",
         "score": 1
@@ -382,7 +352,7 @@
         "language": "eng",
         "definition": "▯ expects that ▯ is the case.",
         "notes": "",
-        "gloss": "",
+        "gloss": "expect",
         "author": "robintown",
         "date": "2021-08-02T04:08:09.439Z",
         "score": 1
@@ -412,7 +382,7 @@
         "language": "eng",
         "definition": "‘or equivalently’",
         "notes": "",
-        "gloss": "",
+        "gloss": "or equivalently",
         "author": "uakci",
         "date": "2021-08-18T15:12:09.895Z",
         "score": 1
@@ -442,7 +412,7 @@
         "language": "eng",
         "definition": "▯ and ▯ are similar in relevant ways, except that the former has property ▯ to a greater extent than the latter.",
         "notes": "",
-        "gloss": "",
+        "gloss": "more",
         "author": "uakci",
         "date": "2021-10-02T14:45:44.333Z",
         "score": 1
@@ -472,99 +442,9 @@
         "language": "eng",
         "definition": "▯ is a traitor to ▯.",
         "notes": "",
-        "gloss": "",
+        "gloss": "traitor",
         "author": "robintown",
         "date": "2021-11-06T22:18:09.229Z",
-        "score": 1
-      }
-    ]
-  },
-  {
-    "toaq": "jeycıa",
-    "discriminator": "",
-    "is_a_lemma": false,
-    "is_official": false,
-    "officialized": false,
-    "type": "predicate",
-    "frame": "",
-    "distribution": "",
-    "pronominal_class": "",
-    "subject": "",
-    "examples": [],
-    "etymology": "",
-    "etymological_notes": "",
-    "sememe": "",
-    "synonyms": [],
-    "definition_type": "informal",
-    "translations": [
-      {
-        "id": "-NcugVVaj",
-        "language": "eng",
-        "definition": "▯ is agender.",
-        "notes": "",
-        "gloss": "",
-        "author": "uakci",
-        "date": "2021-11-07T12:18:03.839Z",
-        "score": 1
-      }
-    ]
-  },
-  {
-    "toaq": "jeymaıcıa",
-    "discriminator": "",
-    "is_a_lemma": false,
-    "is_official": false,
-    "officialized": false,
-    "type": "predicate",
-    "frame": "",
-    "distribution": "",
-    "pronominal_class": "",
-    "subject": "",
-    "examples": [],
-    "etymology": "",
-    "etymological_notes": "",
-    "sememe": "",
-    "synonyms": [],
-    "definition_type": "informal",
-    "translations": [
-      {
-        "id": "Odd9zGHFW",
-        "language": "eng",
-        "definition": "▯ is asexual/aromantic",
-        "notes": "",
-        "gloss": "",
-        "author": "uakci",
-        "date": "2022-02-08T11:49:15.338Z",
-        "score": 1
-      }
-    ]
-  },
-  {
-    "toaq": "chıry",
-    "discriminator": "",
-    "is_a_lemma": false,
-    "is_official": false,
-    "officialized": false,
-    "type": "interjection",
-    "frame": "",
-    "distribution": "",
-    "pronominal_class": "",
-    "subject": "",
-    "examples": [],
-    "etymology": "",
-    "etymological_notes": "",
-    "sememe": "",
-    "synonyms": [],
-    "definition_type": "informal",
-    "translations": [
-      {
-        "id": "flaIRgM1q",
-        "language": "eng",
-        "definition": "‘fuck! shit!’",
-        "notes": "",
-        "gloss": "",
-        "author": "Laqme",
-        "date": "2022-03-05T21:14:02.423Z",
         "score": 1
       }
     ]
@@ -592,7 +472,7 @@
         "language": "eng",
         "definition": "▯ are a polycule.",
         "notes": "",
-        "gloss": "",
+        "gloss": "polycule",
         "author": "robintown",
         "date": "2022-05-22T01:15:29.497Z",
         "score": 1
@@ -622,7 +502,7 @@
         "language": "eng",
         "definition": "▯ forgets ▯.",
         "notes": "",
-        "gloss": "",
+        "gloss": "forget",
         "author": "robintown",
         "date": "2022-06-20T18:58:11.396Z",
         "score": 1
@@ -682,39 +562,9 @@
         "language": "eng",
         "definition": "▯ has asthma / is an asthmatic.",
         "notes": "",
-        "gloss": "",
+        "gloss": "asthmatic",
         "author": "uakci",
         "date": "2022-08-18T18:22:43.393Z",
-        "score": 1
-      }
-    ]
-  },
-  {
-    "toaq": "meıly",
-    "discriminator": "",
-    "is_a_lemma": false,
-    "is_official": false,
-    "officialized": false,
-    "type": "predicate",
-    "frame": "",
-    "distribution": "",
-    "pronominal_class": "",
-    "subject": "",
-    "examples": [],
-    "etymology": "",
-    "etymological_notes": "",
-    "sememe": "",
-    "synonyms": [],
-    "definition_type": "informal",
-    "translations": [
-      {
-        "id": "1BzxoNpvO",
-        "language": "eng",
-        "definition": "▯ is an apple tree (of the genus Malus).",
-        "notes": "",
-        "gloss": "",
-        "author": "Machy",
-        "date": "2022-09-03T19:59:37.842Z",
         "score": 1
       }
     ]
@@ -742,7 +592,7 @@
         "language": "eng",
         "definition": "▯ enrolls in course ▯.",
         "notes": "",
-        "gloss": "",
+        "gloss": "enroll",
         "author": "uakci",
         "date": "2022-10-20T06:58:27.812Z",
         "score": 1
@@ -772,7 +622,7 @@
         "language": "eng",
         "definition": "▯ finds ▯ at ▯.",
         "notes": "",
-        "gloss": "",
+        "gloss": "find",
         "author": "robintown",
         "date": "2022-12-04T04:01:10.619Z",
         "score": 1
@@ -802,7 +652,7 @@
         "language": "eng",
         "definition": "forms words denoting a vast expanse of something",
         "notes": "",
-        "gloss": "",
+        "gloss": "expanse",
         "author": "jiqci",
         "date": "2023-06-10T16:25:28.628Z",
         "score": 1
@@ -862,7 +712,7 @@
         "language": "eng",
         "definition": "textspeak for **bu dua jí** (I don't know)",
         "notes": "",
-        "gloss": "",
+        "gloss": "idk",
         "author": "Laqme",
         "date": "2023-10-27T22:08:57.326Z",
         "score": 1
@@ -922,7 +772,7 @@
         "language": "eng",
         "definition": "'tsk', 'tut', 'psh'",
         "notes": "",
-        "gloss": "",
+        "gloss": "tsk",
         "author": "Laqme",
         "date": "2023-11-07T15:32:32.275Z",
         "score": 1
@@ -952,7 +802,7 @@
         "language": "eng",
         "definition": "'shh', 'shush'",
         "notes": "",
-        "gloss": "",
+        "gloss": "shh",
         "author": "Laqme",
         "date": "2023-11-07T15:34:09.874Z",
         "score": 1
@@ -982,7 +832,7 @@
         "language": "eng",
         "definition": "abbreviation of **gö** **jıjıe**/**jeokuq** **jí** **hóa** \"in my (honest) opinion / IMO / IMHO\"",
         "notes": "",
-        "gloss": "",
+        "gloss": "IMO",
         "author": "jiqci",
         "date": "2024-03-16T17:55:17.735Z",
         "score": 1
@@ -1012,7 +862,7 @@
         "language": "eng",
         "definition": "contraction of **hí raı**",
         "notes": "",
-        "gloss": "",
+        "gloss": "what",
         "author": "Laqme",
         "date": "2024-04-27T01:02:07.655Z",
         "score": 1
@@ -1042,7 +892,7 @@
         "language": "eng",
         "definition": "contraction of **sá raı**",
         "notes": "",
-        "gloss": "",
+        "gloss": "something",
         "author": "Laqme",
         "date": "2024-04-27T01:03:32.038Z",
         "score": 1
@@ -1072,7 +922,7 @@
         "language": "eng",
         "definition": "exhaling some air through your teeth in appreciation of a joke",
         "notes": "",
-        "gloss": "",
+        "gloss": "heh",
         "author": "Laqme",
         "date": "2024-06-03T19:38:36.253Z",
         "score": 1
@@ -1102,7 +952,7 @@
         "language": "eng",
         "definition": "'umm…' / 'hmm…'",
         "notes": "",
-        "gloss": "",
+        "gloss": "umm",
         "author": "Laqme",
         "date": "2024-08-07T13:16:09.160Z",
         "score": 1
@@ -1132,7 +982,7 @@
         "language": "eng",
         "definition": "textspeak abbreviation of **gö chı jí hóa**",
         "notes": "",
-        "gloss": "",
+        "gloss": "I think",
         "author": "Laqme",
         "date": "2024-09-01T07:48:02.226Z",
         "score": 1
@@ -1162,7 +1012,7 @@
         "language": "eng",
         "definition": "except",
         "notes": "",
-        "gloss": "",
+        "gloss": "except",
         "author": "salarua",
         "date": "2024-10-05T22:28:13.553Z",
         "score": 1
@@ -1192,7 +1042,7 @@
         "language": "eng",
         "definition": "\"in the sense that\"",
         "notes": "",
-        "gloss": "",
+        "gloss": "in that",
         "author": "Laqme",
         "date": "2024-10-24T17:27:19.594Z",
         "score": 1
@@ -1222,7 +1072,7 @@
         "language": "eng",
         "definition": "\"so much that\"",
         "notes": "",
-        "gloss": "",
+        "gloss": "so much that",
         "author": "Laqme",
         "date": "2024-10-25T12:08:21.191Z",
         "score": 1
@@ -1252,7 +1102,7 @@
         "language": "eng",
         "definition": "\"enabling\", \"allowing\"",
         "notes": "",
-        "gloss": "",
+        "gloss": "enabling",
         "author": "Laqme",
         "date": "2024-10-25T12:18:15.470Z",
         "score": 1
@@ -1282,7 +1132,7 @@
         "language": "eng",
         "definition": "\"as much as\"",
         "notes": "",
-        "gloss": "",
+        "gloss": "as much as",
         "author": "Laqme",
         "date": "2025-03-10T22:03:37.488Z",
         "score": 1
@@ -1312,7 +1162,7 @@
         "language": "eng",
         "definition": "\"more than\"",
         "notes": "",
-        "gloss": "",
+        "gloss": "more than",
         "author": "Laqme",
         "date": "2025-03-10T22:05:30.112Z",
         "score": 1
@@ -1372,7 +1222,7 @@
         "language": "eng",
         "definition": "make the next word not attach to incorporated/predicatizer objects",
         "notes": "",
-        "gloss": "",
+        "gloss": "[detach from objects]",
         "author": "Laqme",
         "date": "2025-03-30T22:59:46.416Z",
         "score": 1
@@ -1402,7 +1252,7 @@
         "language": "eng",
         "definition": "textspeak for **nu máo jí** (me too, me neither)",
         "notes": "",
-        "gloss": "",
+        "gloss": "me too",
         "author": "evie",
         "date": "2025-04-12T18:01:37.584Z",
         "score": 1
@@ -1440,6 +1290,36 @@
     ]
   },
   {
+    "toaq": "jị̂aq-",
+    "discriminator": "",
+    "is_a_lemma": false,
+    "is_official": false,
+    "officialized": false,
+    "type": "prefix",
+    "frame": "",
+    "distribution": "",
+    "pronominal_class": "",
+    "subject": "",
+    "examples": [],
+    "etymology": "",
+    "etymological_notes": "",
+    "sememe": "",
+    "synonyms": [],
+    "definition_type": "informal",
+    "translations": [
+      {
+        "id": "4sopBa3KO",
+        "language": "eng",
+        "definition": "turn a modality into a complementizer adjoining to a noun phrase to resolve its referents to the possible-worlds predicated by the complementizer clause",
+        "notes": "",
+        "gloss": "COMP.IF",
+        "author": "uakci",
+        "date": "2025-11-28T11:55:00.590Z",
+        "score": 1
+      }
+    ]
+  },
+  {
     "toaq": "tua seo",
     "discriminator": "",
     "is_a_lemma": false,
@@ -1462,7 +1342,7 @@
         "language": "eng",
         "definition": "▯ marries ▯ to ▯.",
         "notes": "",
-        "gloss": "",
+        "gloss": "marry",
         "author": "Laqme",
         "date": "2018-09-22T16:40:14.000Z",
         "score": 0
@@ -1492,7 +1372,7 @@
         "language": "eng",
         "definition": "▯ are few.",
         "notes": "",
-        "gloss": "",
+        "gloss": "few",
         "author": "Ilmen",
         "date": "2018-09-30T21:25:24.000Z",
         "score": 0
@@ -1522,7 +1402,7 @@
         "language": "eng",
         "definition": "▯ (fact) is verifiable.",
         "notes": "",
-        "gloss": "",
+        "gloss": "verifiable",
         "author": "Ilmen",
         "date": "2018-10-08T19:19:51.000Z",
         "score": 0
@@ -1552,7 +1432,7 @@
         "language": "eng",
         "definition": "▯ is flaccid.",
         "notes": "",
-        "gloss": "",
+        "gloss": "flaccid",
         "author": "Ilmen",
         "date": "2018-10-27T21:36:16.000Z",
         "score": 0
@@ -1582,7 +1462,7 @@
         "language": "eng",
         "definition": "▯ is you (polite pronoun).",
         "notes": "",
-        "gloss": "",
+        "gloss": "you",
         "author": "Ilmen",
         "date": "2018-11-18T12:35:03.000Z",
         "score": 0
@@ -1612,7 +1492,7 @@
         "language": "eng",
         "definition": "▯ is rare in property ▯.",
         "notes": "",
-        "gloss": "",
+        "gloss": "rare",
         "author": "Ilmen",
         "date": "2018-11-18T13:11:53.000Z",
         "score": 0
@@ -1642,7 +1522,7 @@
         "language": "eng",
         "definition": "▯ miss each other's company.",
         "notes": "",
-        "gloss": "",
+        "gloss": "miss each other",
         "author": "Laqme",
         "date": "2018-12-08T16:09:09.000Z",
         "score": 0
@@ -1672,7 +1552,7 @@
         "language": "eng",
         "definition": "▯ trust each other.",
         "notes": "",
-        "gloss": "",
+        "gloss": "trust each other",
         "author": "Laqme",
         "date": "2018-12-08T16:10:25.000Z",
         "score": 0
@@ -1702,7 +1582,7 @@
         "language": "eng",
         "definition": "▯ touch one another / are in contact.",
         "notes": "",
-        "gloss": "",
+        "gloss": "touch one another",
         "author": "Laqme",
         "date": "2018-12-08T16:12:48.000Z",
         "score": 0
@@ -1732,7 +1612,7 @@
         "language": "eng",
         "definition": "▯ are scattered / far away from one another in space.",
         "notes": "",
-        "gloss": "",
+        "gloss": "scattered",
         "author": "Laqme",
         "date": "2018-12-08T16:14:14.000Z",
         "score": 0
@@ -1762,7 +1642,7 @@
         "language": "eng",
         "definition": "▯ long to meet one another.",
         "notes": "",
-        "gloss": "",
+        "gloss": "long to meet one another",
         "author": "Laqme",
         "date": "2018-12-08T16:15:35.000Z",
         "score": 0
@@ -1792,7 +1672,7 @@
         "language": "eng",
         "definition": "▯ see each other.",
         "notes": "",
-        "gloss": "",
+        "gloss": "see each other",
         "author": "Laqme",
         "date": "2018-12-08T16:17:30.000Z",
         "score": 0
@@ -1822,7 +1702,7 @@
         "language": "eng",
         "definition": "▯ are aligned (all next to each other).",
         "notes": "",
-        "gloss": "",
+        "gloss": "aligned",
         "author": "Laqme",
         "date": "2018-12-08T16:18:18.000Z",
         "score": 0
@@ -1852,7 +1732,7 @@
         "language": "eng",
         "definition": "▯ (mutually) hate each other.",
         "notes": "",
-        "gloss": "",
+        "gloss": "hate each other",
         "author": "Laqme",
         "date": "2018-12-08T16:19:20.000Z",
         "score": 0
@@ -1882,7 +1762,7 @@
         "language": "eng",
         "definition": "▯ are mutually adjacent in relationship ▯.",
         "notes": "",
-        "gloss": "",
+        "gloss": "adjacent",
         "author": "Laqme",
         "date": "2018-12-08T16:20:46.000Z",
         "score": 0
@@ -1912,7 +1792,7 @@
         "language": "eng",
         "definition": "▯ love each other.",
         "notes": "",
-        "gloss": "",
+        "gloss": "love each other",
         "author": "Laqme",
         "date": "2018-12-08T16:22:26.000Z",
         "score": 0
@@ -1942,7 +1822,7 @@
         "language": "eng",
         "definition": "▯ are each others' partners / significant others.",
         "notes": "",
-        "gloss": "",
+        "gloss": "each others' partners",
         "author": "Laqme",
         "date": "2018-12-08T16:27:14.000Z",
         "score": 0
@@ -1972,7 +1852,7 @@
         "language": "eng",
         "definition": "▯ rhyme with each other.",
         "notes": "",
-        "gloss": "",
+        "gloss": "rhyme with each other",
         "author": "Laqme",
         "date": "2018-12-08T16:30:43.000Z",
         "score": 0
@@ -2002,7 +1882,7 @@
         "language": "eng",
         "definition": "▯ are similar / resemble each other.",
         "notes": "",
-        "gloss": "",
+        "gloss": "similar",
         "author": "Laqme",
         "date": "2018-12-08T16:46:55.000Z",
         "score": 0
@@ -2032,7 +1912,7 @@
         "language": "eng",
         "definition": "▯ are married to each other.",
         "notes": "",
-        "gloss": "",
+        "gloss": "married to each other",
         "author": "Laqme",
         "date": "2018-12-08T16:47:10.000Z",
         "score": 0
@@ -2062,7 +1942,7 @@
         "language": "eng",
         "definition": "▯ have sex with each other.",
         "notes": "",
-        "gloss": "",
+        "gloss": "have sex with each other",
         "author": "Laqme",
         "date": "2018-12-08T16:47:38.000Z",
         "score": 0
@@ -2092,7 +1972,7 @@
         "language": "eng",
         "definition": "▯ (re-)assures ▯ that ▯ is the case",
         "notes": "",
-        "gloss": "",
+        "gloss": "reassure",
         "author": "seaqtaq",
         "date": "2019-01-01T01:04:12.000Z",
         "score": 0
@@ -2122,7 +2002,7 @@
         "language": "eng",
         "definition": "▯ procreates/reproduces; ▯ begets offspring ▯.",
         "notes": "",
-        "gloss": "",
+        "gloss": "procreates",
         "author": "Ilmen",
         "date": "2019-01-02T17:04:09.000Z",
         "score": 0
@@ -2152,7 +2032,7 @@
         "language": "eng",
         "definition": "▯ skiis (on snow)",
         "notes": "",
-        "gloss": "",
+        "gloss": "ski",
         "author": "seaqtaq",
         "date": "2019-01-09T00:20:03.000Z",
         "score": 0
@@ -2182,7 +2062,7 @@
         "language": "eng",
         "definition": "▯ bathes.",
         "notes": "",
-        "gloss": "",
+        "gloss": "bathe",
         "author": "Ilmen",
         "date": "2019-01-11T22:38:41.000Z",
         "score": 0
@@ -2212,7 +2092,7 @@
         "language": "eng",
         "definition": "▯ = ▯ − ▯.",
         "notes": "",
-        "gloss": "",
+        "gloss": "minus",
         "author": "Ilmen",
         "date": "2019-01-16T18:06:01.000Z",
         "score": 0
@@ -2242,7 +2122,7 @@
         "language": "eng",
         "definition": "It really do be like that",
         "notes": "",
-        "gloss": "",
+        "gloss": "it really is",
         "author": "seaqtaq",
         "date": "2019-01-21T06:12:26.000Z",
         "score": 0
@@ -2272,39 +2152,9 @@
         "language": "eng",
         "definition": "▯ cleans ▯.",
         "notes": "",
-        "gloss": "",
+        "gloss": "cleans",
         "author": "Laqme",
         "date": "2019-01-26T21:55:03.000Z",
-        "score": 0
-      }
-    ]
-  },
-  {
-    "toaq": "ra(sıu)choatoaı",
-    "discriminator": "",
-    "is_a_lemma": false,
-    "is_official": false,
-    "officialized": false,
-    "type": "predicate",
-    "frame": "",
-    "distribution": "",
-    "pronominal_class": "",
-    "subject": "",
-    "examples": [],
-    "etymology": "",
-    "etymological_notes": "",
-    "sememe": "",
-    "synonyms": [],
-    "definition_type": "informal",
-    "translations": [
-      {
-        "id": "g7jzCtsCW",
-        "language": "eng",
-        "definition": "▯ is a rhotic sound",
-        "notes": "",
-        "gloss": "",
-        "author": "seaqtaq",
-        "date": "2019-01-28T01:30:59.000Z",
         "score": 0
       }
     ]
@@ -2332,7 +2182,7 @@
         "language": "eng",
         "definition": "▯ asks to marry/proposes to ▯",
         "notes": "",
-        "gloss": "",
+        "gloss": "ask to marry",
         "author": "seaqtaq",
         "date": "2019-01-29T02:52:37.000Z",
         "score": 0
@@ -2362,7 +2212,7 @@
         "language": "eng",
         "definition": "▯ burns ▯",
         "notes": "",
-        "gloss": "",
+        "gloss": "burn",
         "author": "seaqtaq",
         "date": "2019-01-30T00:54:08.000Z",
         "score": 0
@@ -2392,7 +2242,7 @@
         "language": "eng",
         "definition": "▯ is a plain",
         "notes": "",
-        "gloss": "",
+        "gloss": "plain",
         "author": "seaqtaq",
         "date": "2019-01-31T06:38:53.000Z",
         "score": 0
@@ -2422,7 +2272,7 @@
         "language": "eng",
         "definition": "▯ is infinity (mathematical constant ∞).",
         "notes": "",
-        "gloss": "",
+        "gloss": "infinity",
         "author": "Ilmen",
         "date": "2019-02-04T22:21:48.000Z",
         "score": 0
@@ -2452,7 +2302,7 @@
         "language": "eng",
         "definition": "▯ is the concept of life.",
         "notes": "",
-        "gloss": "",
+        "gloss": "concept of life",
         "author": "Laqme",
         "date": "2019-02-05T00:15:10.000Z",
         "score": 0
@@ -2482,7 +2332,7 @@
         "language": "eng",
         "definition": "▯ is the concept of death.",
         "notes": "",
-        "gloss": "",
+        "gloss": "concept of death",
         "author": "Laqme",
         "date": "2019-02-05T00:15:25.000Z",
         "score": 0
@@ -2512,7 +2362,7 @@
         "language": "eng",
         "definition": "▯ opines that ▯ made bad thing ▯ happen;  ▯ blames ▯ for ▯.",
         "notes": "",
-        "gloss": "",
+        "gloss": "blame",
         "author": "Laqme",
         "date": "2019-02-09T13:21:22.000Z",
         "score": 0
@@ -2542,7 +2392,7 @@
         "language": "eng",
         "definition": "▯ asserts that ▯ made bad thing ▯ happen;  ▯ criticizes ▯ for ▯.",
         "notes": "",
-        "gloss": "",
+        "gloss": "criticize",
         "author": "Laqme",
         "date": "2019-02-09T13:22:36.000Z",
         "score": 0
@@ -2572,7 +2422,7 @@
         "language": "eng",
         "definition": "▯ is a learner / student of ▯ (subject).",
         "notes": "",
-        "gloss": "",
+        "gloss": "learner",
         "author": "Laqme",
         "date": "2019-02-14T22:47:49.000Z",
         "score": 0
@@ -2602,7 +2452,7 @@
         "language": "eng",
         "definition": "▯ stops being perceptible; ▯ disappears.",
         "notes": "",
-        "gloss": "",
+        "gloss": "disappear",
         "author": "niucuq",
         "date": "2019-02-15T15:16:52.000Z",
         "score": 0
@@ -2632,7 +2482,7 @@
         "language": "eng",
         "definition": "▯ has a hunger/urge/longing to disappear.",
         "notes": "",
-        "gloss": "",
+        "gloss": "hunger to disappear",
         "author": "niucuq",
         "date": "2019-02-15T15:52:05.000Z",
         "score": 0
@@ -2662,7 +2512,7 @@
         "language": "eng",
         "definition": "▯ promise their mutual love to ▯.",
         "notes": "",
-        "gloss": "",
+        "gloss": "pledge love",
         "author": "niucuq",
         "date": "2019-02-16T03:39:35.000Z",
         "score": 0
@@ -2692,7 +2542,7 @@
         "language": "eng",
         "definition": "… and vice-versa (reciprocity of the two first arguments).",
         "notes": "",
-        "gloss": "",
+        "gloss": "and vice versa",
         "author": "Ilmen",
         "date": "2019-02-18T21:10:52.000Z",
         "score": 0
@@ -2722,7 +2572,7 @@
         "language": "eng",
         "definition": "▯ is a priest/rabbi/imam",
         "notes": "",
-        "gloss": "",
+        "gloss": "priest",
         "author": "seaqtaq",
         "date": "2019-02-22T20:32:25.000Z",
         "score": 0
@@ -2752,7 +2602,7 @@
         "language": "eng",
         "definition": "(fork of official) predicate: ‘practice’; ▯ practices skill ▯.",
         "notes": "",
-        "gloss": "",
+        "gloss": "practice",
         "author": "seaqtaq",
         "date": "2019-02-23T20:23:08.000Z",
         "score": 0
@@ -2782,7 +2632,7 @@
         "language": "eng",
         "definition": "(fork of #-h3KNqJ6s) ▯ is an afternoon/evening snack",
         "notes": "",
-        "gloss": "",
+        "gloss": "snack",
         "author": "seaqtaq",
         "date": "2019-03-01T12:43:55.000Z",
         "score": 0
@@ -2812,7 +2662,7 @@
         "language": "eng",
         "definition": "(fork of #zh_7vMEmt) ▯ feels as if they are repeatedly taking water in their hands, only to watch it consistently fall out (a specific type of frustration)",
         "notes": "",
-        "gloss": "",
+        "gloss": "futile frustration",
         "author": "seaqtaq",
         "date": "2019-03-20T19:03:54.000Z",
         "score": 0
@@ -2842,7 +2692,7 @@
         "language": "eng",
         "definition": "▯ is an attention-seeking person.",
         "notes": "",
-        "gloss": "",
+        "gloss": "attention-seeking person",
         "author": "uakci",
         "date": "2019-03-26T20:23:22.000Z",
         "score": 0
@@ -2872,7 +2722,7 @@
         "language": "eng",
         "definition": "▯ knows they satisfy property ▯.",
         "notes": "",
-        "gloss": "",
+        "gloss": "self-aware",
         "author": "uakci",
         "date": "2019-03-29T14:37:01.000Z",
         "score": 0
@@ -2932,7 +2782,7 @@
         "language": "eng",
         "definition": "▯ is a 八方美人 [hap·pō·bi·jin]; ▯ is a «person beautiful in eight directions» – somebody who tries to appeal to and be a friend of everybody.",
         "notes": "",
-        "gloss": "",
+        "gloss": "people-pleaser",
         "author": "uakci",
         "date": "2019-04-12T17:03:27.000Z",
         "score": 0
@@ -2962,7 +2812,7 @@
         "language": "eng",
         "definition": "▯ isolates ▯ from ▯",
         "notes": "",
-        "gloss": "",
+        "gloss": "isolate",
         "author": "seaqtaq",
         "date": "2019-04-19T20:04:48.000Z",
         "score": 0
@@ -2992,7 +2842,7 @@
         "language": "eng",
         "definition": "▯ asserts that they satisfy property ▯.",
         "notes": "",
-        "gloss": "",
+        "gloss": "claim to be",
         "author": "uakci",
         "date": "2019-04-20T07:31:23.000Z",
         "score": 0
@@ -3022,7 +2872,7 @@
         "language": "eng",
         "definition": "▯ wants to satisfy property ▯.",
         "notes": "",
-        "gloss": "",
+        "gloss": "want",
         "author": "uakci",
         "date": "2019-04-20T07:31:53.000Z",
         "score": 0
@@ -3052,7 +2902,7 @@
         "language": "eng",
         "definition": "▯ are neighbours; ▯ live next to each other.",
         "notes": "",
-        "gloss": "",
+        "gloss": "neighbours",
         "author": "Laqme",
         "date": "2019-04-23T10:28:18.000Z",
         "score": 0
@@ -3082,7 +2932,7 @@
         "language": "eng",
         "definition": "▯ seizes power; ▯ takes control of ▯",
         "notes": "",
-        "gloss": "",
+        "gloss": "seize power",
         "author": "seaqtaq",
         "date": "2019-05-23T21:35:42.108Z",
         "score": 0
@@ -3112,7 +2962,7 @@
         "language": "eng",
         "definition": "▯ is defensive",
         "notes": "",
-        "gloss": "",
+        "gloss": "defensive",
         "author": "seaqtaq",
         "date": "2019-05-28T22:17:57.553Z",
         "score": 0
@@ -3142,7 +2992,7 @@
         "language": "eng",
         "definition": "▯ is territorial",
         "notes": "",
-        "gloss": "",
+        "gloss": "territorial",
         "author": "seaqtaq",
         "date": "2019-05-28T22:18:50.437Z",
         "score": 0
@@ -3172,7 +3022,7 @@
         "language": "eng",
         "definition": "▯ is impulsive",
         "notes": "",
-        "gloss": "",
+        "gloss": "impulsive",
         "author": "seaqtaq",
         "date": "2019-05-28T22:20:21.181Z",
         "score": 0
@@ -3202,7 +3052,7 @@
         "language": "eng",
         "definition": "▯ is a speedometer",
         "notes": "",
-        "gloss": "",
+        "gloss": "speedometer",
         "author": "seaqtaq",
         "date": "2019-06-01T17:33:55.803Z",
         "score": 0
@@ -3232,7 +3082,7 @@
         "language": "eng",
         "definition": "▯ is a barometer",
         "notes": "",
-        "gloss": "",
+        "gloss": "barometer",
         "author": "seaqtaq",
         "date": "2019-06-01T17:36:09.078Z",
         "score": 0
@@ -3262,7 +3112,7 @@
         "language": "eng",
         "definition": "▯ is a telescope",
         "notes": "",
-        "gloss": "",
+        "gloss": "telescope",
         "author": "seaqtaq",
         "date": "2019-06-09T19:48:55.229Z",
         "score": 0
@@ -3292,7 +3142,7 @@
         "language": "eng",
         "definition": "▯ is a door that you keep wanting to push but it's actually a pull door, or vice-versa",
         "notes": "",
-        "gloss": "",
+        "gloss": "Norman door",
         "author": "seaqtaq",
         "date": "2019-06-23T02:51:34.738Z",
         "score": 0
@@ -3352,7 +3202,7 @@
         "language": "eng",
         "definition": "▯ coinhabits with ▯ in ▯",
         "notes": "",
-        "gloss": "",
+        "gloss": "cohabit",
         "author": "seaqtaq",
         "date": "2019-06-30T19:19:20.190Z",
         "score": 0
@@ -3382,7 +3232,7 @@
         "language": "eng",
         "definition": "▯ describes themselves as satisfying property ▯",
         "notes": "",
-        "gloss": "",
+        "gloss": "self-describe",
         "author": "seaqtaq",
         "date": "2019-07-08T13:56:45.865Z",
         "score": 0
@@ -3412,7 +3262,7 @@
         "language": "eng",
         "definition": "▯ fastens ▯ to ▯",
         "notes": "",
-        "gloss": "",
+        "gloss": "fastens",
         "author": "seaqtaq",
         "date": "2019-09-08T15:03:46.628Z",
         "score": 0
@@ -3442,7 +3292,7 @@
         "language": "eng",
         "definition": "▯ declares war on ▯",
         "notes": "",
-        "gloss": "",
+        "gloss": "declares war",
         "author": "seaqtaq",
         "date": "2019-09-17T19:19:51.108Z",
         "score": 0
@@ -3472,7 +3322,7 @@
         "language": "eng",
         "definition": "▯ declares war on ▯",
         "notes": "",
-        "gloss": "",
+        "gloss": "declares war",
         "author": "seaqtaq",
         "date": "2019-09-17T19:19:51.110Z",
         "score": 0
@@ -3532,7 +3382,7 @@
         "language": "eng",
         "definition": "▯ is a papilla/nipple.",
         "notes": "",
-        "gloss": "",
+        "gloss": "papilla",
         "author": "Hoemai",
         "date": "2019-11-15T16:45:03.533Z",
         "score": 0
@@ -3562,7 +3412,7 @@
         "language": "eng",
         "definition": "▯ is us (he, she, they & I).",
         "notes": "",
-        "gloss": "",
+        "gloss": "us",
         "author": "Hoemai",
         "date": "2019-11-24T15:51:56.104Z",
         "score": 0
@@ -3592,7 +3442,7 @@
         "language": "eng",
         "definition": "▯ is a soviet (council).",
         "notes": "",
-        "gloss": "",
+        "gloss": "soviet",
         "author": "Hoemai",
         "date": "2019-11-25T18:06:13.356Z",
         "score": 0
@@ -3622,7 +3472,7 @@
         "language": "eng",
         "definition": "▯ is soup.",
         "notes": "",
-        "gloss": "",
+        "gloss": "soup",
         "author": "Hoemai",
         "date": "2019-12-11T15:57:13.104Z",
         "score": 0
@@ -3652,7 +3502,7 @@
         "language": "eng",
         "definition": "▯ is bread.",
         "notes": "",
-        "gloss": "",
+        "gloss": "bread",
         "author": "Hoemai",
         "date": "2019-12-16T21:23:24.037Z",
         "score": 0
@@ -3682,7 +3532,7 @@
         "language": "eng",
         "definition": "It would be nice if ▯ were true",
         "notes": "",
-        "gloss": "",
+        "gloss": "would be nice",
         "author": "fagri",
         "date": "2020-01-11T22:23:19.096Z",
         "score": 0
@@ -3712,7 +3562,7 @@
         "language": "eng",
         "definition": "▯ defines ▯ as meaning ▯.",
         "notes": "",
-        "gloss": "",
+        "gloss": "define",
         "author": "seaqtaq",
         "date": "2020-01-12T20:51:48.254Z",
         "score": 0
@@ -3742,7 +3592,7 @@
         "language": "eng",
         "definition": "terminates multi-sentence prenex. The scope of this prenex ends when a new (possibly empty) multi-sentence prenex occurs.",
         "notes": "",
-        "gloss": "",
+        "gloss": "end prenex",
         "author": "Ilmen",
         "date": "2020-01-15T14:25:31.476Z",
         "score": 0
@@ -3772,7 +3622,7 @@
         "language": "eng",
         "definition": "▯ is feral or is an untamed/wild domesticated animal.",
         "notes": "",
-        "gloss": "",
+        "gloss": "feral",
         "author": "Ilmen",
         "date": "2020-01-17T14:13:54.859Z",
         "score": 0
@@ -3802,7 +3652,7 @@
         "language": "eng",
         "definition": "▯ is (the one called) Useful to the Sun.",
         "notes": "",
-        "gloss": "",
+        "gloss": "Useful to Sun",
         "author": "Ilmen",
         "date": "2020-01-27T22:16:59.356Z",
         "score": 0
@@ -3832,39 +3682,9 @@
         "language": "eng",
         "definition": "▯ is a style of writing Toaq where tones 1 and 4 are implied.",
         "notes": "",
-        "gloss": "",
+        "gloss": "sparse tones",
         "author": "uakci",
         "date": "2020-02-05T01:10:20.237Z",
-        "score": 0
-      }
-    ]
-  },
-  {
-    "toaq": "haqzy",
-    "discriminator": "",
-    "is_a_lemma": false,
-    "is_official": true,
-    "officialized": false,
-    "type": "predicate",
-    "frame": "c",
-    "distribution": "d",
-    "pronominal_class": "hoq",
-    "subject": "individual",
-    "examples": [],
-    "etymology": "",
-    "etymological_notes": "",
-    "sememe": "",
-    "synonyms": [],
-    "definition_type": "informal",
-    "translations": [
-      {
-        "id": "Y9qYHgyiY",
-        "language": "eng",
-        "definition": "▯ is a hanzi (chinese character).",
-        "notes": "",
-        "gloss": "",
-        "author": "Hoemai",
-        "date": "2020-02-08T17:16:51.253Z",
         "score": 0
       }
     ]
@@ -3892,7 +3712,7 @@
         "language": "eng",
         "definition": "▯ are all exactly at the same place.",
         "notes": "",
-        "gloss": "",
+        "gloss": "at the same place",
         "author": "Ilmen",
         "date": "2020-02-08T21:40:06.777Z",
         "score": 0
@@ -3922,7 +3742,7 @@
         "language": "eng",
         "definition": "▯ is vegan.",
         "notes": "",
-        "gloss": "",
+        "gloss": "vegan",
         "author": "akesi",
         "date": "2020-02-16T04:19:16.166Z",
         "score": 0
@@ -3952,7 +3772,7 @@
         "language": "eng",
         "definition": "▯ is Lichess—the free online chess server",
         "notes": "",
-        "gloss": "",
+        "gloss": "Lichess",
         "author": "seaqtaq",
         "date": "2020-02-17T22:38:18.504Z",
         "score": 0
@@ -3982,7 +3802,7 @@
         "language": "eng",
         "definition": "▯ is a member of Oligochaeta—the earthworms",
         "notes": "",
-        "gloss": "",
+        "gloss": "earthworm",
         "author": "seaqtaq",
         "date": "2020-02-18T05:06:11.566Z",
         "score": 0
@@ -4012,7 +3832,7 @@
         "language": "eng",
         "definition": "▯, to ▯, shows ▯.",
         "notes": "",
-        "gloss": "",
+        "gloss": "show",
         "author": "Ilmen",
         "date": "2020-02-25T18:03:20.138Z",
         "score": 0
@@ -4042,7 +3862,7 @@
         "language": "eng",
         "definition": "▯ shows to ▯ ▯.",
         "notes": "",
-        "gloss": "",
+        "gloss": "show",
         "author": "uakci",
         "date": "2020-02-25T18:26:45.181Z",
         "score": 0
@@ -4072,7 +3892,7 @@
         "language": "eng",
         "definition": "▯ is located between ▯ and ▯.",
         "notes": "",
-        "gloss": "",
+        "gloss": "between",
         "author": "Ilmen",
         "date": "2020-02-25T19:51:12.974Z",
         "score": 0
@@ -4102,7 +3922,7 @@
         "language": "eng",
         "definition": "▯ is (a quantity of) Fluorine (element 9)",
         "notes": "",
-        "gloss": "",
+        "gloss": "fluorine",
         "author": "seaqtaq",
         "date": "2020-02-26T05:22:46.308Z",
         "score": 0
@@ -4162,7 +3982,7 @@
         "language": "eng",
         "definition": "▯ utters an ‘uh’ sound.",
         "notes": "",
-        "gloss": "",
+        "gloss": "utter ‘uh’ sound",
         "author": "uakci",
         "date": "2020-03-02T06:56:01.031Z",
         "score": 0
@@ -4192,7 +4012,7 @@
         "language": "eng",
         "definition": "▯ transmits via an unstable connection; ▯ irregularly sends data to ▯.",
         "notes": "",
-        "gloss": "",
+        "gloss": "lag",
         "author": "uakci",
         "date": "2020-03-05T09:06:07.329Z",
         "score": 0
@@ -4222,7 +4042,7 @@
         "language": "eng",
         "definition": "(provisional) ▯ is us (me, you, and them)",
         "notes": "",
-        "gloss": "",
+        "gloss": "us",
         "author": "akesi",
         "date": "2020-03-14T06:39:05.762Z",
         "score": 0
@@ -4252,7 +4072,7 @@
         "language": "eng",
         "definition": "▯ is everything, ▯ is all of existence",
         "notes": "",
-        "gloss": "",
+        "gloss": "everything",
         "author": "akesi",
         "date": "2020-04-02T11:21:00.735Z",
         "score": 0
@@ -4282,7 +4102,7 @@
         "language": "eng",
         "definition": "▯ is sitelen sitelen.",
         "notes": "",
-        "gloss": "",
+        "gloss": "sitelen sitelen",
         "author": "uakci",
         "date": "2020-04-07T15:14:14.226Z",
         "score": 0
@@ -4312,7 +4132,7 @@
         "language": "eng",
         "definition": "▯ are sweet baked goods; ▯ is a cake/cookie/confection.",
         "notes": "",
-        "gloss": "",
+        "gloss": "sweet baked goods",
         "author": "uakci",
         "date": "2020-04-08T11:52:33.505Z",
         "score": 0
@@ -4342,39 +4162,9 @@
         "language": "eng",
         "definition": "▯, in Universal Coordinated Time (UTC), is at time ▯.",
         "notes": "",
-        "gloss": "",
+        "gloss": "UTC time",
         "author": "uakci",
         "date": "2020-04-15T22:20:26.160Z",
-        "score": 0
-      }
-    ]
-  },
-  {
-    "toaq": "noy",
-    "discriminator": "",
-    "is_a_lemma": false,
-    "is_official": false,
-    "officialized": false,
-    "type": "predicate",
-    "frame": "",
-    "distribution": "",
-    "pronominal_class": "",
-    "subject": "",
-    "examples": [],
-    "etymology": "",
-    "etymological_notes": "",
-    "sememe": "",
-    "synonyms": [],
-    "definition_type": "informal",
-    "translations": [
-      {
-        "id": "HNfwskBLG",
-        "language": "eng",
-        "definition": "▯ is liquid",
-        "notes": "",
-        "gloss": "",
-        "author": "akesi",
-        "date": "2020-04-23T02:34:27.196Z",
         "score": 0
       }
     ]
@@ -4402,7 +4192,7 @@
         "language": "eng",
         "definition": "▯ is George.",
         "notes": "",
-        "gloss": "",
+        "gloss": "George",
         "author": "Ilmen",
         "date": "2020-05-19T20:07:21.513Z",
         "score": 0
@@ -4432,7 +4222,7 @@
         "language": "eng",
         "definition": "▯ experiences wanderlust/a longing for far-off places.",
         "notes": "",
-        "gloss": "",
+        "gloss": "experience wanderlust",
         "author": "Hoemai",
         "date": "2020-05-20T10:43:20.498Z",
         "score": 0
@@ -4462,7 +4252,7 @@
         "language": "eng",
         "definition": "▯ makes it seem that ▯; ▯ makes ▯ seem to satisfy property ▯.",
         "notes": "",
-        "gloss": "",
+        "gloss": "make it seem",
         "author": "uakci",
         "date": "2020-05-20T14:09:10.802Z",
         "score": 0
@@ -4492,7 +4282,7 @@
         "language": "eng",
         "definition": "▯ is ours (of you & I).",
         "notes": "",
-        "gloss": "",
+        "gloss": "ours",
         "author": "Ilmen",
         "date": "2020-05-24T18:02:18.264Z",
         "score": 0
@@ -4522,7 +4312,7 @@
         "language": "eng",
         "definition": "convert a binary predicate relating two properties into a quantifier (with the ability to bind a variable).",
         "notes": "",
-        "gloss": "",
+        "gloss": "quantifier",
         "author": "Ilmen",
         "date": "2020-06-03T12:33:02.599Z",
         "score": 0
@@ -4552,7 +4342,7 @@
         "language": "eng",
         "definition": "▯ is the colour pink.",
         "notes": "",
-        "gloss": "",
+        "gloss": "colour pink",
         "author": "akesi",
         "date": "2020-06-06T08:56:39.672Z",
         "score": 0
@@ -4582,7 +4372,7 @@
         "language": "eng",
         "definition": "▯ says complaint ▯ (quote) to ▯.",
         "notes": "",
-        "gloss": "",
+        "gloss": "complain",
         "author": "Ilmen",
         "date": "2020-06-06T19:17:58.465Z",
         "score": 0
@@ -4612,7 +4402,7 @@
         "language": "eng",
         "definition": "▯ is the same as ▯ in the sense that the same things do ▯ to each of them",
         "notes": "",
-        "gloss": "",
+        "gloss": "alike",
         "author": "fagri",
         "date": "2020-06-13T01:30:15.640Z",
         "score": 0
@@ -4672,7 +4462,7 @@
         "language": "eng",
         "definition": "▯ is a bread clip",
         "notes": "",
-        "gloss": "",
+        "gloss": "bread clip",
         "author": "fagri",
         "date": "2020-06-20T06:41:02.255Z",
         "score": 0
@@ -4702,7 +4492,7 @@
         "language": "eng",
         "definition": "in state of affairs ▯, ▯ plays semantic role described by property ▯",
         "notes": "",
-        "gloss": "",
+        "gloss": "role",
         "author": "seaqtaq",
         "date": "2021-07-24T04:26:12.256Z",
         "score": 0
@@ -4732,7 +4522,7 @@
         "language": "eng",
         "definition": "in state of affairs ▯,  ▯ serves as the natural/anticipated/desired outcome",
         "notes": "",
-        "gloss": "",
+        "gloss": "has outcome",
         "author": "seaqtaq",
         "date": "2021-07-24T04:26:29.326Z",
         "score": 0
@@ -4762,7 +4552,7 @@
         "language": "eng",
         "definition": "in state of affairs ▯, the semantic role of INSTRUMENT is assumed by ▯",
         "notes": "",
-        "gloss": "",
+        "gloss": "has instrument",
         "author": "seaqtaq",
         "date": "2021-07-24T04:27:25.034Z",
         "score": 0
@@ -4792,7 +4582,7 @@
         "language": "eng",
         "definition": "in state of affairs ▯, the semantic role of AGENT is assumed by ▯",
         "notes": "",
-        "gloss": "",
+        "gloss": "has agent",
         "author": "seaqtaq",
         "date": "2021-07-24T04:28:03.399Z",
         "score": 0
@@ -4822,7 +4612,7 @@
         "language": "eng",
         "definition": "in state of affairs ▯, the semantic role of EXPERIENCER is assumed by ▯",
         "notes": "",
-        "gloss": "",
+        "gloss": "has experiencer",
         "author": "seaqtaq",
         "date": "2021-07-24T04:30:05.385Z",
         "score": 0
@@ -4852,7 +4642,7 @@
         "language": "eng",
         "definition": "in state of affairs ▯, the semantic role of STIMULUS is assumed by ▯",
         "notes": "",
-        "gloss": "",
+        "gloss": "has stimulus",
         "author": "seaqtaq",
         "date": "2021-07-24T04:30:39.706Z",
         "score": 0
@@ -4882,7 +4672,7 @@
         "language": "eng",
         "definition": "in state of affairs ▯, the semantic role of SOURCE is assumed by ▯",
         "notes": "",
-        "gloss": "",
+        "gloss": "has source",
         "author": "seaqtaq",
         "date": "2021-07-24T04:31:33.194Z",
         "score": 0
@@ -4912,7 +4702,7 @@
         "language": "eng",
         "definition": "in state of affairs ▯, the semantic role of AGENT or ENABLER is assumed by ▯",
         "notes": "",
-        "gloss": "",
+        "gloss": "has agent",
         "author": "seaqtaq",
         "date": "2021-07-24T04:32:10.347Z",
         "score": 0
@@ -4942,7 +4732,7 @@
         "language": "eng",
         "definition": "in state of affairs ▯, ▯ serves as a resource to be figuratively or literally depleted",
         "notes": "",
-        "gloss": "",
+        "gloss": "resource role",
         "author": "seaqtaq",
         "date": "2021-07-25T03:43:43.871Z",
         "score": 0
@@ -4972,7 +4762,7 @@
         "language": "eng",
         "definition": "▯ is a milk colloid involving ▯-ers; ▯ is cereal / (in general terms) milk “soup” served with delicacy/-ies that satisfy property ▯; ▯ is breakfast cereal / oatmeal/porridge.",
         "notes": "",
-        "gloss": "",
+        "gloss": "cereal",
         "author": "uakci",
         "date": "2021-07-28T18:09:51.504Z",
         "score": 0
@@ -5002,7 +4792,7 @@
         "language": "eng",
         "definition": "▯ is protein-rich/high-protein.",
         "notes": "",
-        "gloss": "",
+        "gloss": "protein-rich",
         "author": "uakci",
         "date": "2021-07-28T21:13:09.550Z",
         "score": 0
@@ -5032,7 +4822,7 @@
         "language": "eng",
         "definition": "▯ is fibrous / rich in fibre/fiber.",
         "notes": "",
-        "gloss": "",
+        "gloss": "fibrous",
         "author": "uakci",
         "date": "2021-07-28T21:13:26.774Z",
         "score": 0
@@ -5062,7 +4852,7 @@
         "language": "eng",
         "definition": "▯ is ashamed; ▯ feels shame.",
         "notes": "",
-        "gloss": "",
+        "gloss": "ashamed",
         "author": "nabyspicy",
         "date": "2021-08-09T05:08:08.833Z",
         "score": 0
@@ -5092,7 +4882,7 @@
         "language": "eng",
         "definition": "▯ is a circle (shape)",
         "notes": "",
-        "gloss": "",
+        "gloss": "circle",
         "author": "fagri",
         "date": "2021-08-11T03:28:13.299Z",
         "score": 0
@@ -5122,7 +4912,7 @@
         "language": "eng",
         "definition": "Satisfying property ▯ does not prevent on from satisfying property ▯",
         "notes": "",
-        "gloss": "",
+        "gloss": "compatible with",
         "author": "fagri",
         "date": "2021-08-13T05:38:19.946Z",
         "score": 0
@@ -5152,7 +4942,7 @@
         "language": "eng",
         "definition": "▯ is cloth",
         "notes": "",
-        "gloss": "",
+        "gloss": "cloth",
         "author": "fagri",
         "date": "2021-08-13T22:05:33.983Z",
         "score": 0
@@ -5182,7 +4972,7 @@
         "language": "eng",
         "definition": "▯ is a wash cloth",
         "notes": "",
-        "gloss": "",
+        "gloss": "wash cloth",
         "author": "fagri",
         "date": "2021-08-13T22:05:52.347Z",
         "score": 0
@@ -5212,7 +5002,7 @@
         "language": "eng",
         "definition": "▯ is a handkerchief",
         "notes": "",
-        "gloss": "",
+        "gloss": "handkerchief",
         "author": "fagri",
         "date": "2021-08-13T22:06:25.952Z",
         "score": 0
@@ -5242,7 +5032,7 @@
         "language": "eng",
         "definition": "▯ likes themselves.",
         "notes": "",
-        "gloss": "",
+        "gloss": "like themselves",
         "author": "uakci",
         "date": "2021-08-15T12:29:20.374Z",
         "score": 0
@@ -5272,7 +5062,7 @@
         "language": "eng",
         "definition": "▯ like each other.",
         "notes": "",
-        "gloss": "",
+        "gloss": "like each other",
         "author": "uakci",
         "date": "2021-08-15T12:29:35.252Z",
         "score": 0
@@ -5302,7 +5092,7 @@
         "language": "eng",
         "definition": "▯ beats up / beats the hell out of ▯ (rendering the latter broken or badly hurt/damaged).",
         "notes": "",
-        "gloss": "",
+        "gloss": "beat up",
         "author": "Laqme",
         "date": "2021-08-16T01:57:16.309Z",
         "score": 0
@@ -5332,7 +5122,7 @@
         "language": "eng",
         "definition": "▯ is a gender; ▯ is a/the gender role achieved by performing roles ▯.",
         "notes": "",
-        "gloss": "",
+        "gloss": "gender",
         "author": "uakci",
         "date": "2021-08-17T07:12:28.097Z",
         "score": 0
@@ -5362,7 +5152,7 @@
         "language": "eng",
         "definition": "▯ is a social identity; ▯ describes who one wishes to socialize with.",
         "notes": "",
-        "gloss": "",
+        "gloss": "social identity",
         "author": "uakci",
         "date": "2021-08-17T07:17:43.935Z",
         "score": 0
@@ -5392,7 +5182,7 @@
         "language": "eng",
         "definition": "▯ touches ▯ (agentively).",
         "notes": "",
-        "gloss": "",
+        "gloss": "touch",
         "author": "uakci",
         "date": "2021-08-26T19:10:22.965Z",
         "score": 0
@@ -5422,7 +5212,7 @@
         "language": "eng",
         "definition": "▯ comes into touch with ▯ (whether inadvertently or by their own action).",
         "notes": "",
-        "gloss": "",
+        "gloss": "touch",
         "author": "uakci",
         "date": "2021-08-26T19:10:46.672Z",
         "score": 0
@@ -5452,7 +5242,7 @@
         "language": "eng",
         "definition": "▯ comes into touch with ▯ (agentively); ▯ presses up against ▯ (one sense).",
         "notes": "",
-        "gloss": "",
+        "gloss": "touch",
         "author": "uakci",
         "date": "2021-08-26T19:11:14.408Z",
         "score": 0
@@ -5482,7 +5272,7 @@
         "language": "eng",
         "definition": "▯ saves face during satisfying property ▯.",
         "notes": "",
-        "gloss": "",
+        "gloss": "save face",
         "author": "uakci",
         "date": "2021-09-04T14:40:53.025Z",
         "score": 0
@@ -5512,7 +5302,7 @@
         "language": "eng",
         "definition": "▯ loses face.",
         "notes": "",
-        "gloss": "",
+        "gloss": "lose face",
         "author": "uakci",
         "date": "2021-09-04T14:41:46.386Z",
         "score": 0
@@ -5542,7 +5332,7 @@
         "language": "eng",
         "definition": "▯ arrives at conclusion ▯; ▯ makes up their mind.",
         "notes": "",
-        "gloss": "",
+        "gloss": "conclude",
         "author": "uakci",
         "date": "2021-09-04T14:49:43.243Z",
         "score": 0
@@ -5572,7 +5362,7 @@
         "language": "eng",
         "definition": "There’s no such thing; There’s a contradiction; ▯ can’t be / is contradictory/logically inconsistent / zero in number.",
         "notes": "",
-        "gloss": "",
+        "gloss": "can't be",
         "author": "uakci",
         "date": "2021-09-04T20:47:47.930Z",
         "score": 0
@@ -5602,7 +5392,7 @@
         "language": "eng",
         "definition": "▯ suffers from Alzheimer's disease.",
         "notes": "",
-        "gloss": "",
+        "gloss": "Alzheimer's",
         "author": "Hydro",
         "date": "2021-09-05T07:46:52.868Z",
         "score": 0
@@ -5632,7 +5422,7 @@
         "language": "eng",
         "definition": "▯ forgets to do ▯.",
         "notes": "",
-        "gloss": "",
+        "gloss": "forget to do",
         "author": "uakci",
         "date": "2021-09-05T15:19:22.615Z",
         "score": 0
@@ -5662,7 +5452,7 @@
         "language": "eng",
         "definition": "▯ makes themselves clean.",
         "notes": "",
-        "gloss": "",
+        "gloss": "make themselves clean",
         "author": "uakci",
         "date": "2021-09-05T15:20:41.953Z",
         "score": 0
@@ -5692,7 +5482,7 @@
         "language": "eng",
         "definition": "▯ is a HPV (human papillomavirus).",
         "notes": "",
-        "gloss": "",
+        "gloss": "HPV",
         "author": "Hydro",
         "date": "2021-09-06T02:36:59.949Z",
         "score": 0
@@ -5722,7 +5512,7 @@
         "language": "eng",
         "definition": "▯ is a HPV (human papillomavirus).",
         "notes": "",
-        "gloss": "",
+        "gloss": "HPV",
         "author": "Hydro",
         "date": "2021-09-06T02:37:44.331Z",
         "score": 0
@@ -5752,7 +5542,7 @@
         "language": "eng",
         "definition": "▯ happens as soon as possible / ASAP.",
         "notes": "",
-        "gloss": "",
+        "gloss": "ASAP",
         "author": "uakci",
         "date": "2021-09-07T10:32:30.281Z",
         "score": 0
@@ -5782,7 +5572,7 @@
         "language": "eng",
         "definition": "obviative 3rd person pronoun.",
         "notes": "",
-        "gloss": "",
+        "gloss": "obviative",
         "author": "Machy",
         "date": "2021-09-08T18:58:22.181Z",
         "score": 0
@@ -5812,7 +5602,7 @@
         "language": "eng",
         "definition": "▯ is a saxophone.",
         "notes": "",
-        "gloss": "",
+        "gloss": "saxophone",
         "author": "Hydro",
         "date": "2021-09-10T11:34:17.972Z",
         "score": 0
@@ -5842,39 +5632,9 @@
         "language": "eng",
         "definition": "▯ is a Korean character.",
         "notes": "",
-        "gloss": "",
+        "gloss": "Korean character",
         "author": "Amo",
         "date": "2021-09-12T18:32:30.679Z",
-        "score": 0
-      }
-    ]
-  },
-  {
-    "toaq": "beryzu",
-    "discriminator": "",
-    "is_a_lemma": false,
-    "is_official": false,
-    "officialized": false,
-    "type": "predicate",
-    "frame": "c",
-    "distribution": "d",
-    "pronominal_class": "hoq",
-    "subject": "individual",
-    "examples": [],
-    "etymology": "",
-    "etymological_notes": "",
-    "sememe": "",
-    "synonyms": [],
-    "definition_type": "informal",
-    "translations": [
-      {
-        "id": "ig2HGUIfi",
-        "language": "eng",
-        "definition": "▯ is eberban (a logical language).",
-        "notes": "",
-        "gloss": "",
-        "author": "uakci",
-        "date": "2021-09-27T19:53:15.624Z",
         "score": 0
       }
     ]
@@ -5902,7 +5662,7 @@
         "language": "eng",
         "definition": "▯ is a gadget/trinket/tool.",
         "notes": "",
-        "gloss": "",
+        "gloss": "gadget",
         "author": "Laqme",
         "date": "2021-10-05T08:40:45.961Z",
         "score": 0
@@ -5932,7 +5692,7 @@
         "language": "eng",
         "definition": "▯ is a takeout box",
         "notes": "",
-        "gloss": "",
+        "gloss": "takeout box",
         "author": "salarua",
         "date": "2021-10-08T17:40:55.356Z",
         "score": 0
@@ -5962,7 +5722,7 @@
         "language": "eng",
         "definition": "▯ is a CD rack",
         "notes": "",
-        "gloss": "",
+        "gloss": "CD rack",
         "author": "salarua",
         "date": "2021-10-08T17:41:40.442Z",
         "score": 0
@@ -5992,7 +5752,7 @@
         "language": "eng",
         "definition": "Good luck! / Here's to success!",
         "notes": "",
-        "gloss": "",
+        "gloss": "good luck",
         "author": "Laqme",
         "date": "2021-10-09T12:37:00.635Z",
         "score": 0
@@ -6022,7 +5782,7 @@
         "language": "eng",
         "definition": "▯ allows ▯ to happen; ▯ accepts for ▯ to be done.",
         "notes": "",
-        "gloss": "",
+        "gloss": "allow",
         "author": "uakci",
         "date": "2021-10-11T13:52:21.292Z",
         "score": 0
@@ -6052,7 +5812,7 @@
         "language": "eng",
         "definition": "▯ learns that ▯ is the case.",
         "notes": "",
-        "gloss": "",
+        "gloss": "learn",
         "author": "Machy",
         "date": "2021-10-14T00:54:53.249Z",
         "score": 0
@@ -6082,7 +5842,7 @@
         "language": "eng",
         "definition": "▯ is mycelium.",
         "notes": "",
-        "gloss": "",
+        "gloss": "mycelium",
         "author": "robintown",
         "date": "2021-10-21T04:13:58.751Z",
         "score": 0
@@ -6112,7 +5872,7 @@
         "language": "eng",
         "definition": "▯ gaslights ▯",
         "notes": "",
-        "gloss": "",
+        "gloss": "gaslight",
         "author": "fagri",
         "date": "2021-10-25T01:06:58.271Z",
         "score": 0
@@ -6142,7 +5902,7 @@
         "language": "eng",
         "definition": "▯ is an emerald",
         "notes": "",
-        "gloss": "",
+        "gloss": "emerald",
         "author": "seaqtaq",
         "date": "2021-10-25T21:33:11.158Z",
         "score": 0
@@ -6172,7 +5932,7 @@
         "language": "eng",
         "definition": "Ignoring ▯, ▯ is the case; ▯ is dropped as a formal argument, and ▯ is the case; Regardless of / Not bearing any [relevant] relation to ▯, ▯ holds.",
         "notes": "",
-        "gloss": "",
+        "gloss": "ignoring",
         "author": "uakci",
         "date": "2021-10-25T22:17:05.329Z",
         "score": 0
@@ -6202,7 +5962,7 @@
         "language": "eng",
         "definition": "▯ is boiled / sous vide-d / cooked by being submerged in liquid",
         "notes": "",
-        "gloss": "",
+        "gloss": "boiled",
         "author": "el",
         "date": "2021-10-25T22:32:09.328Z",
         "score": 0
@@ -6232,7 +5992,7 @@
         "language": "eng",
         "definition": "▯ is “raw”; ▯ is cooked in a way that doesn’t involve heating it up.",
         "notes": "",
-        "gloss": "",
+        "gloss": "raw",
         "author": "uakci",
         "date": "2021-10-25T22:32:33.939Z",
         "score": 0
@@ -6262,7 +6022,7 @@
         "language": "eng",
         "definition": "▯ is lightly fried / gently browned / sautéed.",
         "notes": "",
-        "gloss": "",
+        "gloss": "lightly fried",
         "author": "uakci",
         "date": "2021-10-25T22:33:28.032Z",
         "score": 0
@@ -6292,7 +6052,7 @@
         "language": "eng",
         "definition": "▯ is pan-fried / cooked on flat-top / etc",
         "notes": "",
-        "gloss": "",
+        "gloss": "pan-fried",
         "author": "el",
         "date": "2021-10-25T22:33:37.833Z",
         "score": 0
@@ -6322,7 +6082,7 @@
         "language": "eng",
         "definition": "▯ is fried.",
         "notes": "",
-        "gloss": "",
+        "gloss": "fried",
         "author": "uakci",
         "date": "2021-10-25T23:08:17.071Z",
         "score": 0
@@ -6352,7 +6112,7 @@
         "language": "eng",
         "definition": "▯ is fermented; ▯ undergoes fermentation.",
         "notes": "",
-        "gloss": "",
+        "gloss": "fermented",
         "author": "uakci",
         "date": "2021-10-25T23:16:20.990Z",
         "score": 0
@@ -6382,7 +6142,7 @@
         "language": "eng",
         "definition": "in state of affairs ▯, the semantic roles of both AGENT and PATIENT are assumed by ▯",
         "notes": "",
-        "gloss": "",
+        "gloss": "has agent-patient",
         "author": "seaqtaq",
         "date": "2021-10-27T20:14:04.861Z",
         "score": 0
@@ -6412,7 +6172,7 @@
         "language": "eng",
         "definition": "State of affairs ▯ occurs with regard to ▯.",
         "notes": "",
-        "gloss": "",
+        "gloss": "regarding",
         "author": "Machy",
         "date": "2021-10-27T21:23:54.976Z",
         "score": 0
@@ -6442,7 +6202,7 @@
         "language": "eng",
         "definition": "▯ flexes (metaphorical use of the word)",
         "notes": "",
-        "gloss": "",
+        "gloss": "flex",
         "author": "fagri",
         "date": "2021-10-29T04:04:23.936Z",
         "score": 0
@@ -6502,7 +6262,7 @@
         "language": "eng",
         "definition": "▯ is a comb.",
         "notes": "",
-        "gloss": "",
+        "gloss": "comb",
         "author": "uakci",
         "date": "2021-11-07T01:54:05.471Z",
         "score": 0
@@ -6532,7 +6292,7 @@
         "language": "eng",
         "definition": "▯ is a byte.",
         "notes": "",
-        "gloss": "",
+        "gloss": "byte",
         "author": "uakci",
         "date": "2021-11-07T03:55:04.476Z",
         "score": 0
@@ -6562,7 +6322,7 @@
         "language": "eng",
         "definition": "▯ is genderqueer/transgender.",
         "notes": "",
-        "gloss": "",
+        "gloss": "genderqueer",
         "author": "uakci",
         "date": "2021-11-07T12:14:54.820Z",
         "score": 0
@@ -6592,7 +6352,7 @@
         "language": "eng",
         "definition": "▯ is transgender and identifying as the opposite of their assigned gender at birth.",
         "notes": "",
-        "gloss": "",
+        "gloss": "transgender",
         "author": "uakci",
         "date": "2021-11-07T12:15:41.252Z",
         "score": 0
@@ -6622,9 +6382,39 @@
         "language": "eng",
         "definition": "▯ is intergender.",
         "notes": "",
-        "gloss": "",
+        "gloss": "intergender",
         "author": "uakci",
         "date": "2021-11-07T12:17:22.014Z",
+        "score": 0
+      }
+    ]
+  },
+  {
+    "toaq": "jeycıa",
+    "discriminator": "",
+    "is_a_lemma": false,
+    "is_official": false,
+    "officialized": false,
+    "type": "predicate",
+    "frame": "c",
+    "distribution": "d",
+    "pronominal_class": "ho",
+    "subject": "individual",
+    "examples": [],
+    "etymology": "",
+    "etymological_notes": "",
+    "sememe": "",
+    "synonyms": [],
+    "definition_type": "informal",
+    "translations": [
+      {
+        "id": "-NcugVVaj",
+        "language": "eng",
+        "definition": "▯ is agender.",
+        "notes": "",
+        "gloss": "agender",
+        "author": "uakci",
+        "date": "2021-11-07T12:18:03.839Z",
         "score": 0
       }
     ]
@@ -6652,7 +6442,7 @@
         "language": "eng",
         "definition": "▯ is cassgender / rejects gender altogether.",
         "notes": "",
-        "gloss": "",
+        "gloss": "cassgender",
         "author": "uakci",
         "date": "2021-11-07T12:18:46.552Z",
         "score": 0
@@ -6682,7 +6472,7 @@
         "language": "eng",
         "definition": "▯ has xenogender/third gender identity ▯.",
         "notes": "",
-        "gloss": "",
+        "gloss": "have xenogender",
         "author": "uakci",
         "date": "2021-11-07T12:19:47.926Z",
         "score": 0
@@ -6712,7 +6502,7 @@
         "language": "eng",
         "definition": "▯ has property ▯, which is not dependent on gender; ▯ has gender-agnostic property ▯.",
         "notes": "",
-        "gloss": "",
+        "gloss": "gender-neutral",
         "author": "uakci",
         "date": "2021-11-07T12:22:56.989Z",
         "score": 0
@@ -6742,7 +6532,7 @@
         "language": "eng",
         "definition": "▯ satisfies property ▯, which is not discriminated in terms of gender; ▯ is gender-equal in terms of property ▯.",
         "notes": "",
-        "gloss": "",
+        "gloss": "gender-equal",
         "author": "uakci",
         "date": "2021-11-07T12:23:48.409Z",
         "score": 0
@@ -6772,7 +6562,7 @@
         "language": "eng",
         "definition": "▯ has gender-specific property ▯; ▯ is gendered in property ▯.",
         "notes": "",
-        "gloss": "",
+        "gloss": "gendered",
         "author": "uakci",
         "date": "2021-11-07T12:24:24.705Z",
         "score": 0
@@ -6802,7 +6592,7 @@
         "language": "eng",
         "definition": "▯ describes ▯ as having property ▯.",
         "notes": "",
-        "gloss": "",
+        "gloss": "describe as",
         "author": "uakci",
         "date": "2021-11-10T10:08:33.229Z",
         "score": 0
@@ -6832,7 +6622,7 @@
         "language": "eng",
         "definition": "▯ asserts to addressee ▯ that ▯ is the case.",
         "notes": "",
-        "gloss": "",
+        "gloss": "assert to",
         "author": "Ilmen",
         "date": "2021-11-11T17:53:32.378Z",
         "score": 0
@@ -6862,7 +6652,7 @@
         "language": "eng",
         "definition": "▯ is punk rock.",
         "notes": "",
-        "gloss": "",
+        "gloss": "punk rock",
         "author": "robintown",
         "date": "2021-11-13T02:43:55.088Z",
         "score": 0
@@ -6892,7 +6682,7 @@
         "language": "eng",
         "definition": "▯ flowers/blooms.",
         "notes": "",
-        "gloss": "",
+        "gloss": "flower",
         "author": "robintown",
         "date": "2021-11-15T20:06:59.316Z",
         "score": 0
@@ -6922,7 +6712,7 @@
         "language": "eng",
         "definition": "▯ and ▯ make small talk.",
         "notes": "",
-        "gloss": "",
+        "gloss": "small talk",
         "author": "Machy",
         "date": "2021-11-18T00:31:11.883Z",
         "score": 0
@@ -6952,7 +6742,7 @@
         "language": "eng",
         "definition": "▯ is transgender/genderqueer.",
         "notes": "",
-        "gloss": "",
+        "gloss": "transgender",
         "author": "uakci",
         "date": "2021-11-19T15:51:51.012Z",
         "score": 0
@@ -6982,7 +6772,7 @@
         "language": "eng",
         "definition": "▯ is cisgender/gender-conforming.",
         "notes": "",
-        "gloss": "",
+        "gloss": "cisgender",
         "author": "uakci",
         "date": "2021-11-19T15:52:04.467Z",
         "score": 0
@@ -7012,7 +6802,7 @@
         "language": "eng",
         "definition": "▯ is a sock",
         "notes": "",
-        "gloss": "",
+        "gloss": "sock",
         "author": "fagri",
         "date": "2021-11-20T22:22:40.917Z",
         "score": 0
@@ -7042,7 +6832,7 @@
         "language": "eng",
         "definition": "▯ is euler's number",
         "notes": "",
-        "gloss": "",
+        "gloss": "e",
         "author": "seaqtaq",
         "date": "2021-11-29T08:07:30.464Z",
         "score": 0
@@ -7072,7 +6862,7 @@
         "language": "eng",
         "definition": "▯ disenfranchises/robs ▯ of their freedom to ▯.",
         "notes": "",
-        "gloss": "",
+        "gloss": "disenfranchise",
         "author": "robintown",
         "date": "2021-12-27T21:38:29.029Z",
         "score": 0
@@ -7102,7 +6892,7 @@
         "language": "eng",
         "definition": "▯ proclaims victory against ▯.",
         "notes": "",
-        "gloss": "",
+        "gloss": "proclaim victory",
         "author": "robintown",
         "date": "2021-12-29T06:41:32.992Z",
         "score": 0
@@ -7132,7 +6922,7 @@
         "language": "eng",
         "definition": "▯ surrenders to / admits defeat against ▯.",
         "notes": "",
-        "gloss": "",
+        "gloss": "surrender to",
         "author": "robintown",
         "date": "2021-12-29T06:42:22.810Z",
         "score": 0
@@ -7162,7 +6952,7 @@
         "language": "eng",
         "definition": "▯ cares about ▯; ▯ considers ▯ important.",
         "notes": "",
-        "gloss": "",
+        "gloss": "care about",
         "author": "robintown",
         "date": "2021-12-29T23:47:13.109Z",
         "score": 0
@@ -7192,7 +6982,7 @@
         "language": "eng",
         "definition": "▯ congratulates ▯ for satisfying property ▯.",
         "notes": "",
-        "gloss": "",
+        "gloss": "congratulate",
         "author": "robintown",
         "date": "2021-12-31T01:42:47.038Z",
         "score": 0
@@ -7222,7 +7012,7 @@
         "language": "eng",
         "definition": "▯ compete to satisfy property ▯.",
         "notes": "",
-        "gloss": "",
+        "gloss": "compete",
         "author": "robintown",
         "date": "2022-01-05T16:56:33.266Z",
         "score": 0
@@ -7252,7 +7042,7 @@
         "language": "eng",
         "definition": "▯ is a chain.",
         "notes": "",
-        "gloss": "",
+        "gloss": "chain",
         "author": "Amo",
         "date": "2022-01-25T03:33:39.470Z",
         "score": 0
@@ -7282,7 +7072,7 @@
         "language": "eng",
         "definition": "▯ is a proper part of ▯.",
         "notes": "",
-        "gloss": "",
+        "gloss": "proper part",
         "author": "robintown",
         "date": "2022-02-03T02:27:49.501Z",
         "score": 0
@@ -7312,7 +7102,7 @@
         "language": "eng",
         "definition": "▯ satisfies the predicate that defines **kuy**.",
         "notes": "",
-        "gloss": "",
+        "gloss": "is kúy",
         "author": "uakci",
         "date": "2022-02-04T23:44:06.534Z",
         "score": 0
@@ -7342,7 +7132,7 @@
         "language": "eng",
         "definition": "▯ satisfies the predicate that defines **fuy**.",
         "notes": "",
-        "gloss": "",
+        "gloss": "is fúy",
         "author": "uakci",
         "date": "2022-02-04T23:44:18.422Z",
         "score": 0
@@ -7372,7 +7162,7 @@
         "language": "eng",
         "definition": "▯ communicates with ▯ about ▯.",
         "notes": "",
-        "gloss": "",
+        "gloss": "communicate",
         "author": "Ilmen",
         "date": "2022-02-06T22:15:51.613Z",
         "score": 0
@@ -7402,7 +7192,7 @@
         "language": "eng",
         "definition": "▯ charms/seduces ▯ into satisfying property ▯.",
         "notes": "",
-        "gloss": "",
+        "gloss": "charm",
         "author": "Laqme",
         "date": "2022-02-08T00:22:37.172Z",
         "score": 0
@@ -7432,9 +7222,39 @@
         "language": "eng",
         "definition": "▯ has lasting stress/trauma/burnout.",
         "notes": "",
-        "gloss": "",
+        "gloss": "have lasting stress",
         "author": "uakci",
         "date": "2022-02-08T11:46:29.140Z",
+        "score": 0
+      }
+    ]
+  },
+  {
+    "toaq": "jeymaıcıa",
+    "discriminator": "",
+    "is_a_lemma": false,
+    "is_official": false,
+    "officialized": false,
+    "type": "predicate",
+    "frame": "c",
+    "distribution": "d",
+    "pronominal_class": "ho",
+    "subject": "individual",
+    "examples": [],
+    "etymology": "",
+    "etymological_notes": "",
+    "sememe": "",
+    "synonyms": [],
+    "definition_type": "informal",
+    "translations": [
+      {
+        "id": "Odd9zGHFW",
+        "language": "eng",
+        "definition": "▯ is asexual/aromantic",
+        "notes": "",
+        "gloss": "asexual",
+        "author": "uakci",
+        "date": "2022-02-08T11:49:15.338Z",
         "score": 0
       }
     ]
@@ -7462,7 +7282,7 @@
         "language": "eng",
         "definition": "▯ is homosexual/homoromantic.",
         "notes": "",
-        "gloss": "",
+        "gloss": "homosexual",
         "author": "uakci",
         "date": "2022-02-08T11:49:52.505Z",
         "score": 0
@@ -7492,7 +7312,7 @@
         "language": "eng",
         "definition": "▯ is heterosexual/heteroromantic.",
         "notes": "",
-        "gloss": "",
+        "gloss": "heterosexual",
         "author": "uakci",
         "date": "2022-02-08T11:50:14.960Z",
         "score": 0
@@ -7522,7 +7342,7 @@
         "language": "eng",
         "definition": "▯ is sexually attracted to ▯ types of people.",
         "notes": "",
-        "gloss": "",
+        "gloss": "attracted to",
         "author": "uakci",
         "date": "2022-02-08T11:52:30.586Z",
         "score": 0
@@ -7552,7 +7372,7 @@
         "language": "eng",
         "definition": "▯ is non-sexually romantically (e.g., platonically or asexually) attracted to ▯ types of people.",
         "notes": "",
-        "gloss": "",
+        "gloss": "romantically attracted to",
         "author": "uakci",
         "date": "2022-02-08T11:52:56.467Z",
         "score": 0
@@ -7582,7 +7402,7 @@
         "language": "eng",
         "definition": "Same brain!",
         "notes": "",
-        "gloss": "",
+        "gloss": "same brain",
         "author": "robintown",
         "date": "2022-02-08T16:04:01.985Z",
         "score": 0
@@ -7612,7 +7432,7 @@
         "language": "eng",
         "definition": "▯ pays back to ▯ repayment ▯.",
         "notes": "",
-        "gloss": "",
+        "gloss": "repay",
         "author": "Laqme",
         "date": "2022-02-08T17:30:07.762Z",
         "score": 0
@@ -7642,7 +7462,7 @@
         "language": "eng",
         "definition": "▯ is bnuuy.",
         "notes": "",
-        "gloss": "",
+        "gloss": "bnuuy",
         "author": "uakci",
         "date": "2022-02-09T09:37:05.672Z",
         "score": 0
@@ -7672,7 +7492,7 @@
         "language": "eng",
         "definition": "▯ is cute in a gay way.",
         "notes": "",
-        "gloss": "",
+        "gloss": "cute in gay way",
         "author": "uakci",
         "date": "2022-02-10T02:46:14.258Z",
         "score": 0
@@ -7702,7 +7522,7 @@
         "language": "eng",
         "definition": "▯ feels gender dysphoria.",
         "notes": "",
-        "gloss": "",
+        "gloss": "feel gender dysphoria",
         "author": "uakci",
         "date": "2022-02-10T02:46:34.497Z",
         "score": 0
@@ -7732,7 +7552,7 @@
         "language": "eng",
         "definition": "▯ happens for no apparent reason.",
         "notes": "",
-        "gloss": "",
+        "gloss": "for no reason",
         "author": "robintown",
         "date": "2022-02-13T05:40:32.437Z",
         "score": 0
@@ -7762,7 +7582,7 @@
         "language": "eng",
         "definition": "▯ sends a message to ▯ over an instant messenging service.",
         "notes": "",
-        "gloss": "",
+        "gloss": "message",
         "author": "uakci",
         "date": "2022-02-14T18:11:56.614Z",
         "score": 0
@@ -7792,7 +7612,7 @@
         "language": "eng",
         "definition": "▯ chat.",
         "notes": "",
-        "gloss": "",
+        "gloss": "chat",
         "author": "uakci",
         "date": "2022-02-14T18:12:04.404Z",
         "score": 0
@@ -7822,7 +7642,7 @@
         "language": "eng",
         "definition": "▯ gores/prods/stabs ▯.",
         "notes": "",
-        "gloss": "",
+        "gloss": "gore",
         "author": "uakci",
         "date": "2022-02-15T02:46:15.334Z",
         "score": 0
@@ -7852,7 +7672,7 @@
         "language": "eng",
         "definition": "▯ is tropical.",
         "notes": "",
-        "gloss": "",
+        "gloss": "tropical",
         "author": "robintown",
         "date": "2022-02-19T15:01:03.278Z",
         "score": 0
@@ -7882,7 +7702,7 @@
         "language": "eng",
         "definition": "▯ sniffs.",
         "notes": "",
-        "gloss": "",
+        "gloss": "sniff",
         "author": "robintown",
         "date": "2022-02-20T20:15:42.919Z",
         "score": 0
@@ -7912,7 +7732,7 @@
         "language": "eng",
         "definition": "“yeah, mhm, okay” (phatic)",
         "notes": "",
-        "gloss": "",
+        "gloss": "yeah",
         "author": "uakci",
         "date": "2022-02-21T03:37:21.009Z",
         "score": 0
@@ -7942,7 +7762,7 @@
         "language": "eng",
         "definition": "▯ happens in(to) direction / towards ▯.",
         "notes": "",
-        "gloss": "",
+        "gloss": "towards",
         "author": "uakci",
         "date": "2022-02-21T10:56:31.110Z",
         "score": 0
@@ -7972,7 +7792,7 @@
         "language": "eng",
         "definition": "the United Nations",
         "notes": "",
-        "gloss": "",
+        "gloss": "United Nations",
         "author": "Laqme",
         "date": "2022-03-01T11:50:01.954Z",
         "score": 0
@@ -8002,7 +7822,7 @@
         "language": "eng",
         "definition": "▯ signs ▯ to ▯ (as in a sign language).",
         "notes": "",
-        "gloss": "",
+        "gloss": "sign",
         "author": "Laqme",
         "date": "2022-03-03T01:21:28.204Z",
         "score": 0
@@ -8032,7 +7852,7 @@
         "language": "eng",
         "definition": "▯ gestures to ▯ that they (the former) satisfy ▯.",
         "notes": "",
-        "gloss": "",
+        "gloss": "gesture",
         "author": "Laqme",
         "date": "2022-03-03T01:23:02.362Z",
         "score": 0
@@ -8062,7 +7882,7 @@
         "language": "eng",
         "definition": "▯ plays physical sport ▯.",
         "notes": "",
-        "gloss": "",
+        "gloss": "play sport",
         "author": "Laqme",
         "date": "2022-03-03T01:25:25.910Z",
         "score": 0
@@ -8092,9 +7912,39 @@
         "language": "eng",
         "definition": "▯ rolls.",
         "notes": "",
-        "gloss": "",
+        "gloss": "roll",
         "author": "robintown",
         "date": "2022-03-03T01:46:27.496Z",
+        "score": 0
+      }
+    ]
+  },
+  {
+    "toaq": "chıry",
+    "discriminator": "",
+    "is_a_lemma": false,
+    "is_official": false,
+    "officialized": false,
+    "type": "interjection",
+    "frame": "",
+    "distribution": "",
+    "pronominal_class": "",
+    "subject": "",
+    "examples": [],
+    "etymology": "",
+    "etymological_notes": "",
+    "sememe": "",
+    "synonyms": [],
+    "definition_type": "informal",
+    "translations": [
+      {
+        "id": "flaIRgM1q",
+        "language": "eng",
+        "definition": "‘fuck! shit!’",
+        "notes": "",
+        "gloss": "fuck",
+        "author": "Laqme",
+        "date": "2022-03-05T21:14:02.423Z",
         "score": 0
       }
     ]
@@ -8122,7 +7972,7 @@
         "language": "eng",
         "definition": "▯ is banana bread.",
         "notes": "",
-        "gloss": "",
+        "gloss": "banana bread",
         "author": "Laqme",
         "date": "2022-03-07T16:30:41.472Z",
         "score": 0
@@ -8152,7 +8002,7 @@
         "language": "eng",
         "definition": "▯ happens without ▯ happening.",
         "notes": "",
-        "gloss": "",
+        "gloss": "without",
         "author": "uakci",
         "date": "2022-03-10T00:13:21.335Z",
         "score": 0
@@ -8182,7 +8032,7 @@
         "language": "eng",
         "definition": "▯ does physical exercise.",
         "notes": "",
-        "gloss": "",
+        "gloss": "exercise",
         "author": "Laqme",
         "date": "2022-03-14T15:32:34.140Z",
         "score": 0
@@ -8212,7 +8062,7 @@
         "language": "eng",
         "definition": "▯ exerts kinetic force upon ▯.",
         "notes": "",
-        "gloss": "",
+        "gloss": "exert kinetic force on",
         "author": "uakci",
         "date": "2022-03-17T11:54:04.638Z",
         "score": 0
@@ -8242,7 +8092,7 @@
         "language": "eng",
         "definition": "a Toaqic moon goddess in salarua's worldbuilding",
         "notes": "",
-        "gloss": "",
+        "gloss": "Nioedo",
         "author": "Laqme",
         "date": "2022-03-24T00:16:20.503Z",
         "score": 0
@@ -8272,7 +8122,7 @@
         "language": "eng",
         "definition": "a Toaqic sun god in salarua's worldbuilding",
         "notes": "",
-        "gloss": "",
+        "gloss": "Iraoha",
         "author": "Laqme",
         "date": "2022-03-24T00:17:08.099Z",
         "score": 0
@@ -8302,7 +8152,7 @@
         "language": "eng",
         "definition": "▯ is fed up satisfying property ▯.",
         "notes": "",
-        "gloss": "",
+        "gloss": "fed up",
         "author": "uakci",
         "date": "2022-03-31T17:30:56.585Z",
         "score": 0
@@ -8332,7 +8182,7 @@
         "language": "eng",
         "definition": "▯ is a whitelist/allowlist/access control list for access to property ▯.",
         "notes": "",
-        "gloss": "",
+        "gloss": "whitelist",
         "author": "uakci",
         "date": "2022-04-15T04:59:02.344Z",
         "score": 0
@@ -8362,7 +8212,7 @@
         "language": "eng",
         "definition": "▯ is a blacklist/denylist/block list for access to satisfying property ▯.",
         "notes": "",
-        "gloss": "",
+        "gloss": "blacklist",
         "author": "uakci",
         "date": "2022-04-15T05:00:50.263Z",
         "score": 0
@@ -8392,7 +8242,7 @@
         "language": "eng",
         "definition": "▯ sniffs/snorts.",
         "notes": "",
-        "gloss": "",
+        "gloss": "sniff",
         "author": "uakci",
         "date": "2022-04-15T06:04:13.422Z",
         "score": 0
@@ -8422,7 +8272,7 @@
         "language": "eng",
         "definition": "▯ craves gender property ▯.",
         "notes": "",
-        "gloss": "",
+        "gloss": "crave gender",
         "author": "uakci",
         "date": "2022-04-15T17:17:13.021Z",
         "score": 0
@@ -8452,7 +8302,7 @@
         "language": "eng",
         "definition": "▯ gender-envies ▯ for gender trait ▯.",
         "notes": "",
-        "gloss": "",
+        "gloss": "gender-envy",
         "author": "uakci",
         "date": "2022-04-15T17:17:41.191Z",
         "score": 0
@@ -8482,7 +8332,7 @@
         "language": "eng",
         "definition": "▯ is prepared meat.",
         "notes": "",
-        "gloss": "",
+        "gloss": "prepared meat",
         "author": "uakci",
         "date": "2022-04-16T00:43:47.555Z",
         "score": 0
@@ -8512,7 +8362,7 @@
         "language": "eng",
         "definition": "▯ swears to themselves that they satisfy property ▯; ▯ holds themselves accountable in satisfying property ▯.",
         "notes": "",
-        "gloss": "",
+        "gloss": "swear to self",
         "author": "uakci",
         "date": "2022-04-19T19:35:37.824Z",
         "score": 0
@@ -8542,7 +8392,7 @@
         "language": "eng",
         "definition": "▯ is a faerie/fairy, an elf or an imp, or a brownie.",
         "notes": "",
-        "gloss": "",
+        "gloss": "faerie",
         "author": "uakci",
         "date": "2022-04-22T07:39:27.115Z",
         "score": 0
@@ -8572,7 +8422,7 @@
         "language": "eng",
         "definition": "▯ is imaginary; ▯ is made up; ▯ is non-existent.",
         "notes": "",
-        "gloss": "",
+        "gloss": "imaginary",
         "author": "Laqme",
         "date": "2022-04-25T17:16:51.867Z",
         "score": 0
@@ -8602,7 +8452,7 @@
         "language": "eng",
         "definition": "▯ wears macbook ▯ as body armor plate.",
         "notes": "",
-        "gloss": "",
+        "gloss": "wear macbook armor",
         "author": "Ilmen",
         "date": "2022-05-01T14:14:46.219Z",
         "score": 0
@@ -8632,7 +8482,7 @@
         "language": "eng",
         "definition": "▯ is pitch black.",
         "notes": "",
-        "gloss": "",
+        "gloss": "pitch black",
         "author": "Laqme",
         "date": "2022-05-09T17:09:32.611Z",
         "score": 0
@@ -8662,7 +8512,7 @@
         "language": "eng",
         "definition": "▯ is a pearl.",
         "notes": "",
-        "gloss": "",
+        "gloss": "pearl",
         "author": "Laqme",
         "date": "2022-05-10T10:40:48.405Z",
         "score": 0
@@ -8692,7 +8542,7 @@
         "language": "eng",
         "definition": "▯ is nickel.",
         "notes": "",
-        "gloss": "",
+        "gloss": "nickel",
         "author": "Laqme",
         "date": "2022-05-10T11:09:33.846Z",
         "score": 0
@@ -8722,7 +8572,7 @@
         "language": "eng",
         "definition": "▯ twitches/jolts/strains/flexes.",
         "notes": "",
-        "gloss": "",
+        "gloss": "twitch",
         "author": "uakci",
         "date": "2022-05-11T13:27:18.761Z",
         "score": 0
@@ -8752,39 +8602,9 @@
         "language": "eng",
         "definition": "▯ flies through the air.",
         "notes": "",
-        "gloss": "",
+        "gloss": "fly",
         "author": "Laqme",
         "date": "2022-05-11T17:07:18.246Z",
-        "score": 0
-      }
-    ]
-  },
-  {
-    "toaq": "doqhey",
-    "discriminator": "",
-    "is_a_lemma": false,
-    "is_official": false,
-    "officialized": false,
-    "type": "predicate",
-    "frame": "",
-    "distribution": "",
-    "pronominal_class": "",
-    "subject": "",
-    "examples": [],
-    "etymology": "",
-    "etymological_notes": "",
-    "sememe": "",
-    "synonyms": [],
-    "definition_type": "informal",
-    "translations": [
-      {
-        "id": "m0G1x4vnu",
-        "language": "eng",
-        "definition": "▯ is an abbreviation of ▯.",
-        "notes": "",
-        "gloss": "",
-        "author": "uakci",
-        "date": "2022-05-13T19:59:33.666Z",
         "score": 0
       }
     ]
@@ -8812,7 +8632,7 @@
         "language": "eng",
         "definition": "▯ is the original (in a temporal sense) version of ▯.",
         "notes": "",
-        "gloss": "",
+        "gloss": "original",
         "author": "uakci",
         "date": "2022-05-15T12:31:51.328Z",
         "score": 0
@@ -8842,7 +8662,7 @@
         "language": "eng",
         "definition": "▯ should happen in place of ▯ if the latter does not occur; ▯ is an alternative to ▯; ▯ should be done in case ▯, which should be done, is not done.",
         "notes": "",
-        "gloss": "",
+        "gloss": "alternative",
         "author": "uakci",
         "date": "2022-05-17T13:25:38.633Z",
         "score": 0
@@ -8872,7 +8692,7 @@
         "language": "eng",
         "definition": "▯ happens as a substitute for / instead of / in place of ▯.",
         "notes": "",
-        "gloss": "",
+        "gloss": "happen instead of",
         "author": "uakci",
         "date": "2022-05-17T13:28:40.736Z",
         "score": 0
@@ -8902,7 +8722,7 @@
         "language": "eng",
         "definition": "▯ is an alternative to ▯ in satisfying property ▯.",
         "notes": "",
-        "gloss": "",
+        "gloss": "alternative",
         "author": "uakci",
         "date": "2022-05-17T13:29:18.497Z",
         "score": 0
@@ -8932,7 +8752,7 @@
         "language": "eng",
         "definition": "▯ is us (me + the ingroup).",
         "notes": "",
-        "gloss": "",
+        "gloss": "us",
         "author": "uakci",
         "date": "2022-05-18T19:24:38.967Z",
         "score": 0
@@ -8962,7 +8782,7 @@
         "language": "eng",
         "definition": "▯ are a couple.",
         "notes": "",
-        "gloss": "",
+        "gloss": "couple",
         "author": "robintown",
         "date": "2022-05-22T17:09:00.465Z",
         "score": 0
@@ -8992,7 +8812,7 @@
         "language": "eng",
         "definition": "▯ talks on the phone with ▯.",
         "notes": "",
-        "gloss": "",
+        "gloss": "call",
         "author": "uakci",
         "date": "2022-05-25T23:04:27.778Z",
         "score": 0
@@ -9022,7 +8842,7 @@
         "language": "eng",
         "definition": "▯ bows.",
         "notes": "",
-        "gloss": "",
+        "gloss": "bow",
         "author": "uakci",
         "date": "2022-05-27T20:09:45.299Z",
         "score": 0
@@ -9052,7 +8872,7 @@
         "language": "eng",
         "definition": "▯ does ▯ in quick motions.",
         "notes": "",
-        "gloss": "",
+        "gloss": "do quickly",
         "author": "uakci",
         "date": "2022-05-27T20:16:40.407Z",
         "score": 0
@@ -9082,7 +8902,7 @@
         "language": "eng",
         "definition": "▯ is excited/restless in anticipation.",
         "notes": "",
-        "gloss": "",
+        "gloss": "excited",
         "author": "uakci",
         "date": "2022-05-29T21:10:00.751Z",
         "score": 0
@@ -9112,7 +8932,7 @@
         "language": "eng",
         "definition": "▯ sweats due to psychological distress.",
         "notes": "",
-        "gloss": "",
+        "gloss": "sweat from anxiety",
         "author": "uakci",
         "date": "2022-05-30T13:39:47.150Z",
         "score": 0
@@ -9142,7 +8962,7 @@
         "language": "eng",
         "definition": "▯ praises/commends ▯.",
         "notes": "",
-        "gloss": "",
+        "gloss": "praise",
         "author": "uakci",
         "date": "2022-06-05T21:12:50.499Z",
         "score": 0
@@ -9172,7 +8992,7 @@
         "language": "eng",
         "definition": "▯ condemns/disavows ▯.",
         "notes": "",
-        "gloss": "",
+        "gloss": "condemn",
         "author": "uakci",
         "date": "2022-06-05T21:14:04.776Z",
         "score": 0
@@ -9202,7 +9022,7 @@
         "language": "eng",
         "definition": "▯ has a bad track record / has bad press.",
         "notes": "",
-        "gloss": "",
+        "gloss": "have bad track record",
         "author": "uakci",
         "date": "2022-06-05T21:14:42.471Z",
         "score": 0
@@ -9232,7 +9052,7 @@
         "language": "eng",
         "definition": "▯ treats ▯ with palliative care.",
         "notes": "",
-        "gloss": "",
+        "gloss": "palliative care",
         "author": "uakci",
         "date": "2022-06-14T13:36:14.680Z",
         "score": 0
@@ -9262,7 +9082,7 @@
         "language": "eng",
         "definition": "▯ rehabilitates ▯.",
         "notes": "",
-        "gloss": "",
+        "gloss": "rehabilitate",
         "author": "uakci",
         "date": "2022-06-14T13:36:52.093Z",
         "score": 0
@@ -9292,7 +9112,7 @@
         "language": "eng",
         "definition": "▯ slithers.",
         "notes": "",
-        "gloss": "",
+        "gloss": "slither",
         "author": "uakci",
         "date": "2022-06-20T10:36:24.391Z",
         "score": 0
@@ -9322,7 +9142,7 @@
         "language": "eng",
         "definition": "▯ is a copy of ▯.",
         "notes": "",
-        "gloss": "",
+        "gloss": "copy of",
         "author": "uakci",
         "date": "2022-06-21T10:12:48.200Z",
         "score": 0
@@ -9352,7 +9172,7 @@
         "language": "eng",
         "definition": "▯ is nonfungible/irreplaceable in property ▯.",
         "notes": "",
-        "gloss": "",
+        "gloss": "nonfungible",
         "author": "uakci",
         "date": "2022-06-22T20:24:11.027Z",
         "score": 0
@@ -9382,7 +9202,7 @@
         "language": "eng",
         "definition": "▯ is irreplaceable in property ▯.",
         "notes": "",
-        "gloss": "",
+        "gloss": "irreplaceable",
         "author": "uakci",
         "date": "2022-06-22T20:34:11.076Z",
         "score": 0
@@ -9412,7 +9232,7 @@
         "language": "eng",
         "definition": "▯ is an NFT (non-fungible token).",
         "notes": "",
-        "gloss": "",
+        "gloss": "NFT",
         "author": "uakci",
         "date": "2022-06-22T20:34:26.054Z",
         "score": 0
@@ -9472,7 +9292,7 @@
         "language": "eng",
         "definition": "▯ is clumsy.",
         "notes": "",
-        "gloss": "",
+        "gloss": "clumsy",
         "author": "uakci",
         "date": "2022-06-24T11:40:24.064Z",
         "score": 0
@@ -9502,7 +9322,7 @@
         "language": "eng",
         "definition": "▯ is graceful.",
         "notes": "",
-        "gloss": "",
+        "gloss": "graceful",
         "author": "uakci",
         "date": "2022-06-24T11:40:35.300Z",
         "score": 0
@@ -9532,7 +9352,7 @@
         "language": "eng",
         "definition": "▯ is a teapot (vessel for brewing tea)",
         "notes": "",
-        "gloss": "",
+        "gloss": "teapot",
         "author": "uakci",
         "date": "2022-06-24T11:50:39.139Z",
         "score": 0
@@ -9562,7 +9382,7 @@
         "language": "eng",
         "definition": "everything",
         "notes": "",
-        "gloss": "",
+        "gloss": "everything",
         "author": "uakci",
         "date": "2022-06-24T12:23:51.115Z",
         "score": 0
@@ -9592,7 +9412,7 @@
         "language": "eng",
         "definition": "▯ is a bothersome presence to ▯.",
         "notes": "",
-        "gloss": "",
+        "gloss": "bothersome presence to",
         "author": "uakci",
         "date": "2022-06-24T12:39:39.884Z",
         "score": 0
@@ -9622,7 +9442,7 @@
         "language": "eng",
         "definition": "▯ comes up to and touches ▯.",
         "notes": "",
-        "gloss": "",
+        "gloss": "come and touch",
         "author": "uakci",
         "date": "2022-06-24T12:43:39.891Z",
         "score": 0
@@ -9652,7 +9472,7 @@
         "language": "eng",
         "definition": "▯ orbits ▯.",
         "notes": "",
-        "gloss": "",
+        "gloss": "orbit",
         "author": "Laqme",
         "date": "2022-06-24T13:07:54.618Z",
         "score": 0
@@ -9682,7 +9502,7 @@
         "language": "eng",
         "definition": "▯ compete in athletic/physical sport ▯.",
         "notes": "",
-        "gloss": "",
+        "gloss": "compete in sport",
         "author": "uakci",
         "date": "2022-06-24T13:15:52.358Z",
         "score": 0
@@ -9712,7 +9532,7 @@
         "language": "eng",
         "definition": "▯ controls their anxiety by satisfying property ▯.",
         "notes": "",
-        "gloss": "",
+        "gloss": "control anxiety",
         "author": "uakci",
         "date": "2022-06-24T14:15:08.500Z",
         "score": 0
@@ -9742,7 +9562,7 @@
         "language": "eng",
         "definition": "▯ is the middle of nowhere.",
         "notes": "",
-        "gloss": "",
+        "gloss": "middle of nowhere",
         "author": "robintown",
         "date": "2022-06-25T13:59:36.864Z",
         "score": 0
@@ -9772,7 +9592,7 @@
         "language": "eng",
         "definition": "▯ steadily grows in property ▯.",
         "notes": "",
-        "gloss": "",
+        "gloss": "steadily grow",
         "author": "uakci",
         "date": "2022-06-25T21:27:51.059Z",
         "score": 0
@@ -9802,7 +9622,7 @@
         "language": "eng",
         "definition": "▯ is an imaginary number.",
         "notes": "",
-        "gloss": "",
+        "gloss": "imaginary number",
         "author": "verte",
         "date": "2022-06-26T04:16:22.146Z",
         "score": 0
@@ -9832,7 +9652,7 @@
         "language": "eng",
         "definition": "▯ is rheum from the eyes (i.e. the gunk/crust sometimes found on one's eyes when one wakes up; also known as \"sleep\")",
         "notes": "",
-        "gloss": "",
+        "gloss": "rheum",
         "author": "el",
         "date": "2022-06-27T18:26:47.631Z",
         "score": 0
@@ -9862,7 +9682,7 @@
         "language": "eng",
         "definition": "▯ are the Flegrean Fields.",
         "notes": "",
-        "gloss": "",
+        "gloss": "Flegrean Fields",
         "author": "Ilmen",
         "date": "2022-06-27T21:13:22.880Z",
         "score": 0
@@ -9892,7 +9712,7 @@
         "language": "eng",
         "definition": "▯ is a cook.",
         "notes": "",
-        "gloss": "",
+        "gloss": "cook",
         "author": "robintown",
         "date": "2022-06-28T03:11:41.574Z",
         "score": 0
@@ -9922,7 +9742,7 @@
         "language": "eng",
         "definition": "▯ finds ▯ obvious.",
         "notes": "",
-        "gloss": "",
+        "gloss": "find obvious",
         "author": "robintown",
         "date": "2022-06-28T03:21:10.397Z",
         "score": 0
@@ -9952,7 +9772,7 @@
         "language": "eng",
         "definition": "▯ falls asleep.",
         "notes": "",
-        "gloss": "",
+        "gloss": "fall asleep",
         "author": "robintown",
         "date": "2022-06-28T03:22:01.130Z",
         "score": 0
@@ -9982,7 +9802,7 @@
         "language": "eng",
         "definition": "▯ wakes up.",
         "notes": "",
-        "gloss": "",
+        "gloss": "wake up",
         "author": "robintown",
         "date": "2022-06-28T03:22:07.264Z",
         "score": 0
@@ -10012,7 +9832,7 @@
         "language": "eng",
         "definition": "▯ are a friend group.",
         "notes": "",
-        "gloss": "",
+        "gloss": "friend group",
         "author": "robintown",
         "date": "2022-06-28T03:24:33.790Z",
         "score": 0
@@ -10042,7 +9862,7 @@
         "language": "eng",
         "definition": "▯ is a tadpole.",
         "notes": "",
-        "gloss": "",
+        "gloss": "tadpole",
         "author": "robintown",
         "date": "2022-06-28T03:25:35.572Z",
         "score": 0
@@ -10072,7 +9892,7 @@
         "language": "eng",
         "definition": "▯ puts ▯ to work; ▯ assigns to ▯ task ▯.",
         "notes": "",
-        "gloss": "",
+        "gloss": "put to work",
         "author": "robintown",
         "date": "2022-06-28T03:29:53.774Z",
         "score": 0
@@ -10102,7 +9922,7 @@
         "language": "eng",
         "definition": "▯ wonders / is curious to know ▯.",
         "notes": "",
-        "gloss": "",
+        "gloss": "wonder",
         "author": "robintown",
         "date": "2022-06-28T03:32:40.279Z",
         "score": 0
@@ -10132,7 +9952,7 @@
         "language": "eng",
         "definition": "▯ is a pop-up market.",
         "notes": "",
-        "gloss": "",
+        "gloss": "pop-up market",
         "author": "robintown",
         "date": "2022-06-28T03:35:01.479Z",
         "score": 0
@@ -10162,7 +9982,7 @@
         "language": "eng",
         "definition": "▯ is hungry; ▯ has a craving for ▯.",
         "notes": "",
-        "gloss": "",
+        "gloss": "hungry",
         "author": "robintown",
         "date": "2022-06-28T04:11:41.719Z",
         "score": 0
@@ -10192,7 +10012,7 @@
         "language": "eng",
         "definition": "▯ is tired/exhausted.",
         "notes": "",
-        "gloss": "",
+        "gloss": "tired",
         "author": "robintown",
         "date": "2022-06-28T04:12:03.673Z",
         "score": 0
@@ -10222,7 +10042,7 @@
         "language": "eng",
         "definition": "▯ is tired/sleepy.",
         "notes": "",
-        "gloss": "",
+        "gloss": "tired",
         "author": "robintown",
         "date": "2022-06-28T04:12:23.682Z",
         "score": 0
@@ -10252,7 +10072,7 @@
         "language": "eng",
         "definition": "▯ are a dozen (12) in number.",
         "notes": "",
-        "gloss": "",
+        "gloss": "dozen",
         "author": "Laqme",
         "date": "2022-06-28T11:46:07.165Z",
         "score": 0
@@ -10282,7 +10102,7 @@
         "language": "eng",
         "definition": "▯ are a gross (144) in number.",
         "notes": "",
-        "gloss": "",
+        "gloss": "gross",
         "author": "Laqme",
         "date": "2022-06-28T11:46:27.888Z",
         "score": 0
@@ -10342,7 +10162,7 @@
         "language": "eng",
         "definition": "▯ feels gender euphoria; ▯ is gender-euphoric.",
         "notes": "",
-        "gloss": "",
+        "gloss": "gender-euphoric",
         "author": "uakci",
         "date": "2022-07-04T08:00:41.130Z",
         "score": 0
@@ -10372,7 +10192,7 @@
         "language": "eng",
         "definition": "▯ feels gender dysphoria; ▯ is gender-dysphoric.",
         "notes": "",
-        "gloss": "",
+        "gloss": "gender-dysphoric",
         "author": "uakci",
         "date": "2022-07-04T08:00:50.684Z",
         "score": 0
@@ -10402,7 +10222,7 @@
         "language": "eng",
         "definition": "Joe is skilled.",
         "notes": "",
-        "gloss": "",
+        "gloss": "Joe is skilled",
         "author": "Amo",
         "date": "2022-07-04T14:44:41.514Z",
         "score": 0
@@ -10432,7 +10252,7 @@
         "language": "eng",
         "definition": "They live in a rural village.",
         "notes": "",
-        "gloss": "",
+        "gloss": "rural village",
         "author": "robintown",
         "date": "2022-07-06T00:05:05.119Z",
         "score": 0
@@ -10462,7 +10282,7 @@
         "language": "eng",
         "definition": "▯ and ▯ are different (but not necessarily disjoint) aggregates; ▯ comprises not the same things as ▯ as a mass/aggregate.",
         "notes": "",
-        "gloss": "",
+        "gloss": "different aggregates",
         "author": "uakci",
         "date": "2022-07-06T07:48:15.673Z",
         "score": 0
@@ -10792,7 +10612,7 @@
         "language": "eng",
         "definition": "▯ is a blankie",
         "notes": "",
-        "gloss": "",
+        "gloss": "blankie",
         "author": "el",
         "date": "2022-07-10T15:43:05.496Z",
         "score": 0
@@ -10822,7 +10642,7 @@
         "language": "eng",
         "definition": "▯ spoon.",
         "notes": "",
-        "gloss": "",
+        "gloss": "spoon",
         "author": "robintown",
         "date": "2022-07-10T16:33:04.608Z",
         "score": 0
@@ -10852,7 +10672,7 @@
         "language": "eng",
         "definition": "Mothman",
         "notes": "",
-        "gloss": "",
+        "gloss": "Mothman",
         "author": "robintown",
         "date": "2022-07-11T01:57:04.759Z",
         "score": 0
@@ -10882,7 +10702,7 @@
         "language": "eng",
         "definition": "▯ is (hyper)vigilant / has their guard up.",
         "notes": "",
-        "gloss": "",
+        "gloss": "vigilant",
         "author": "uakci",
         "date": "2022-07-18T08:28:32.358Z",
         "score": 0
@@ -10912,7 +10732,7 @@
         "language": "eng",
         "definition": "▯ is (a) solid.",
         "notes": "",
-        "gloss": "",
+        "gloss": "solid",
         "author": "uakci",
         "date": "2022-07-19T18:56:54.343Z",
         "score": 0
@@ -10942,7 +10762,7 @@
         "language": "eng",
         "definition": "▯ is (a) liquid.",
         "notes": "",
-        "gloss": "",
+        "gloss": "liquid",
         "author": "uakci",
         "date": "2022-07-19T18:57:06.253Z",
         "score": 0
@@ -10972,7 +10792,7 @@
         "language": "eng",
         "definition": "▯ is vodka.",
         "notes": "",
-        "gloss": "",
+        "gloss": "vodka",
         "author": "Ilmen",
         "date": "2022-07-21T21:31:13.699Z",
         "score": 0
@@ -11002,7 +10822,7 @@
         "language": "eng",
         "definition": "▯ is a vodka pipeline deserving country ▯ from country ▯.",
         "notes": "",
-        "gloss": "",
+        "gloss": "vodka pipeline",
         "author": "Ilmen",
         "date": "2022-07-21T21:36:37.822Z",
         "score": 0
@@ -11032,7 +10852,7 @@
         "language": "eng",
         "definition": "▯ is paranoid/distrustful/overly suspicious.",
         "notes": "",
-        "gloss": "",
+        "gloss": "paranoid",
         "author": "uakci",
         "date": "2022-07-29T22:37:37.652Z",
         "score": 0
@@ -11062,7 +10882,7 @@
         "language": "eng",
         "definition": "▯ is excited.",
         "notes": "",
-        "gloss": "",
+        "gloss": "excited",
         "author": "uakci",
         "date": "2022-07-31T10:51:05.302Z",
         "score": 0
@@ -11092,7 +10912,7 @@
         "language": "eng",
         "definition": "▯ is a container for ▯.",
         "notes": "",
-        "gloss": "",
+        "gloss": "container",
         "author": "uakci",
         "date": "2022-07-31T11:35:07.383Z",
         "score": 0
@@ -11106,10 +10926,10 @@
     "is_official": false,
     "officialized": false,
     "type": "predicate",
-    "frame": "",
-    "distribution": "",
-    "pronominal_class": "",
-    "subject": "",
+    "frame": "c c c",
+    "distribution": "d d d",
+    "pronominal_class": "ho",
+    "subject": "individual",
     "examples": [],
     "etymology": "",
     "etymological_notes": "",
@@ -11122,7 +10942,7 @@
         "language": "eng",
         "definition": "▯ stores/deposits/stashes away/puts away ▯ in ▯.",
         "notes": "",
-        "gloss": "",
+        "gloss": "stash",
         "author": "uakci",
         "date": "2022-07-31T13:20:15.893Z",
         "score": 0
@@ -11152,7 +10972,7 @@
         "language": "eng",
         "definition": "▯ code-switches.",
         "notes": "",
-        "gloss": "",
+        "gloss": "code-switch",
         "author": "uakci",
         "date": "2022-07-31T19:44:52.896Z",
         "score": 0
@@ -11182,7 +11002,7 @@
         "language": "eng",
         "definition": "▯ is elusive/evasive.",
         "notes": "",
-        "gloss": "",
+        "gloss": "elusive",
         "author": "uakci",
         "date": "2022-07-31T21:02:51.217Z",
         "score": 0
@@ -11212,7 +11032,7 @@
         "language": "eng",
         "definition": "▯ is Euler's number.",
         "notes": "",
-        "gloss": "",
+        "gloss": "e",
         "author": "Ilmen",
         "date": "2022-07-31T21:59:32.651Z",
         "score": 0
@@ -11242,7 +11062,7 @@
         "language": "eng",
         "definition": "▯ feels good / has a good feel/vibe/air to it.",
         "notes": "",
-        "gloss": "",
+        "gloss": "feel good",
         "author": "uakci",
         "date": "2022-08-06T10:00:22.426Z",
         "score": 0
@@ -11272,7 +11092,7 @@
         "language": "eng",
         "definition": "▯ is yucky/icky/gooey/goopy/slimy.",
         "notes": "",
-        "gloss": "",
+        "gloss": "yucky",
         "author": "uakci",
         "date": "2022-08-06T10:00:50.001Z",
         "score": 0
@@ -11302,7 +11122,7 @@
         "language": "eng",
         "definition": "▯ has an inviting/friendly/comfy appearance.",
         "notes": "",
-        "gloss": "",
+        "gloss": "comfy",
         "author": "uakci",
         "date": "2022-08-06T10:01:24.106Z",
         "score": 0
@@ -11332,7 +11152,7 @@
         "language": "eng",
         "definition": "▯ is a property, a unary predicate.",
         "notes": "",
-        "gloss": "",
+        "gloss": "property",
         "author": "Ilmen",
         "date": "2022-08-11T20:48:29.786Z",
         "score": 0
@@ -11362,7 +11182,7 @@
         "language": "eng",
         "definition": "▯ is a proposition, a nullary predicate.",
         "notes": "",
-        "gloss": "",
+        "gloss": "proposition",
         "author": "Ilmen",
         "date": "2022-08-11T20:48:51.065Z",
         "score": 0
@@ -11392,7 +11212,7 @@
         "language": "eng",
         "definition": "▯ is a constituent (syntax sense).",
         "notes": "",
-        "gloss": "",
+        "gloss": "constituent",
         "author": "Laqme",
         "date": "2022-08-14T15:04:55.339Z",
         "score": 0
@@ -11422,7 +11242,7 @@
         "language": "eng",
         "definition": "▯ is a verb complex.",
         "notes": "",
-        "gloss": "",
+        "gloss": "verb complex",
         "author": "Laqme",
         "date": "2022-08-14T15:55:07.354Z",
         "score": 0
@@ -11452,7 +11272,7 @@
         "language": "eng",
         "definition": "▯ becomes foggy/muddled/inapparent.",
         "notes": "",
-        "gloss": "",
+        "gloss": "become foggy",
         "author": "uakci",
         "date": "2022-08-18T17:49:40.778Z",
         "score": 0
@@ -11482,39 +11302,9 @@
         "language": "eng",
         "definition": "▯ vanishes from reality.",
         "notes": "",
-        "gloss": "",
+        "gloss": "vanish from reality",
         "author": "Laqme",
         "date": "2022-08-24T11:17:45.557Z",
-        "score": 0
-      }
-    ]
-  },
-  {
-    "toaq": "boareımy",
-    "discriminator": "",
-    "is_a_lemma": false,
-    "is_official": false,
-    "officialized": false,
-    "type": "predicate",
-    "frame": "",
-    "distribution": "",
-    "pronominal_class": "",
-    "subject": "",
-    "examples": [],
-    "etymology": "",
-    "etymological_notes": "",
-    "sememe": "",
-    "synonyms": [],
-    "definition_type": "informal",
-    "translations": [
-      {
-        "id": "i-r4iwDJk",
-        "language": "eng",
-        "definition": "▯ is a choker.",
-        "notes": "",
-        "gloss": "",
-        "author": "mimiaoganhaqpy",
-        "date": "2022-08-26T00:54:23.083Z",
         "score": 0
       }
     ]
@@ -11542,9 +11332,39 @@
         "language": "eng",
         "definition": "▯ is “John Smith” / “Jane Doe” (placeholder name)",
         "notes": "",
-        "gloss": "",
+        "gloss": "John Smith",
         "author": "mimiaoganhaqpy",
         "date": "2022-08-28T04:53:43.684Z",
+        "score": 0
+      }
+    ]
+  },
+  {
+    "toaq": "meıly",
+    "discriminator": "",
+    "is_a_lemma": false,
+    "is_official": false,
+    "officialized": false,
+    "type": "predicate",
+    "frame": "",
+    "distribution": "",
+    "pronominal_class": "",
+    "subject": "",
+    "examples": [],
+    "etymology": "",
+    "etymological_notes": "",
+    "sememe": "",
+    "synonyms": [],
+    "definition_type": "informal",
+    "translations": [
+      {
+        "id": "1BzxoNpvO",
+        "language": "eng",
+        "definition": "▯ is an apple tree (of the genus Malus).",
+        "notes": "",
+        "gloss": "apple tree",
+        "author": "Machy",
+        "date": "2022-09-03T19:59:37.842Z",
         "score": 0
       }
     ]
@@ -11662,7 +11482,7 @@
         "language": "eng",
         "definition": "▯ pertains to Bluetooth",
         "notes": "",
-        "gloss": "",
+        "gloss": "pertain to Bluetooth",
         "author": "salarua",
         "date": "2022-09-15T06:56:26.048Z",
         "score": 0
@@ -11692,7 +11512,7 @@
         "language": "eng",
         "definition": "▯ is a Chinese / Japanese plum (fruit).",
         "notes": "",
-        "gloss": "",
+        "gloss": "Chinese",
         "author": "Laqme",
         "date": "2022-09-28T16:41:55.638Z",
         "score": 0
@@ -11722,7 +11542,7 @@
         "language": "eng",
         "definition": "▯ is a state in country ▯.",
         "notes": "",
-        "gloss": "",
+        "gloss": "state in country",
         "author": "uakci",
         "date": "2022-09-29T17:09:38.255Z",
         "score": 0
@@ -11752,7 +11572,7 @@
         "language": "eng",
         "definition": "▯ is the proposition represented by the next sentence.",
         "notes": "",
-        "gloss": "",
+        "gloss": "proposition",
         "author": "Ilmen",
         "date": "2022-10-02T21:00:51.668Z",
         "score": 0
@@ -11782,7 +11602,7 @@
         "language": "eng",
         "definition": "▯ is juice.",
         "notes": "",
-        "gloss": "",
+        "gloss": "juice",
         "author": "uakci",
         "date": "2022-10-05T07:09:47.192Z",
         "score": 0
@@ -11812,7 +11632,7 @@
         "language": "eng",
         "definition": "▯ happens without issue/complications / smoothly.",
         "notes": "",
-        "gloss": "",
+        "gloss": "happen without issue",
         "author": "uakci",
         "date": "2022-10-06T01:05:00.127Z",
         "score": 0
@@ -11842,7 +11662,7 @@
         "language": "eng",
         "definition": "▯ is a muscle.",
         "notes": "",
-        "gloss": "",
+        "gloss": "muscle",
         "author": "uakci",
         "date": "2022-10-07T09:51:59.388Z",
         "score": 0
@@ -11872,7 +11692,7 @@
         "language": "eng",
         "definition": "▯ is a pencil sharpener.",
         "notes": "",
-        "gloss": "",
+        "gloss": "pencil sharpener",
         "author": "Laqme",
         "date": "2022-10-09T16:29:43.425Z",
         "score": 0
@@ -11902,7 +11722,7 @@
         "language": "eng",
         "definition": "▯ is a frequent(ly had/asked) question.",
         "notes": "",
-        "gloss": "",
+        "gloss": "frequent question",
         "author": "uakci",
         "date": "2022-10-13T07:29:46.837Z",
         "score": 0
@@ -11932,7 +11752,7 @@
         "language": "eng",
         "definition": "▯ appears out-of-place / feels awkward / doesn’t seem like it belongs / is off-beat/an odd-one-out among ▯.",
         "notes": "",
-        "gloss": "",
+        "gloss": "appear out-of-place",
         "author": "uakci",
         "date": "2022-10-19T18:06:05.756Z",
         "score": 0
@@ -11962,7 +11782,7 @@
         "language": "eng",
         "definition": "▯ is glue",
         "notes": "",
-        "gloss": "",
+        "gloss": "glue",
         "author": "el",
         "date": "2022-10-20T00:24:41.463Z",
         "score": 0
@@ -11992,7 +11812,7 @@
         "language": "eng",
         "definition": "▯ registers with ▯ for course ▯.",
         "notes": "",
-        "gloss": "",
+        "gloss": "register",
         "author": "uakci",
         "date": "2022-10-20T07:03:08.428Z",
         "score": 0
@@ -12022,7 +11842,7 @@
         "language": "eng",
         "definition": "▯ is the letter Y.",
         "notes": "",
-        "gloss": "",
+        "gloss": "letter Y",
         "author": "uakci",
         "date": "2022-10-22T09:01:23.691Z",
         "score": 0
@@ -12202,7 +12022,7 @@
         "language": "eng",
         "definition": "▯ is Islam.",
         "notes": "",
-        "gloss": "",
+        "gloss": "Islam",
         "author": "Laqme",
         "date": "2022-10-27T18:08:45.478Z",
         "score": 0
@@ -12232,7 +12052,7 @@
         "language": "eng",
         "definition": "▯ is spiritist (being a spiritist, or relating to spiritists or spiritism)",
         "notes": "",
-        "gloss": "",
+        "gloss": "spiritist",
         "author": "salarua",
         "date": "2022-10-27T22:00:42.837Z",
         "score": 0
@@ -12262,7 +12082,7 @@
         "language": "eng",
         "definition": "▯ is a cushion.",
         "notes": "",
-        "gloss": "",
+        "gloss": "cushion",
         "author": "Ilmen",
         "date": "2022-10-28T15:24:28.682Z",
         "score": 0
@@ -12292,7 +12112,7 @@
         "language": "eng",
         "definition": "▯ is an object whose purpose is to make feel emotion ▯ (possibly by its mere presence).",
         "notes": "",
-        "gloss": "",
+        "gloss": "emotion object",
         "author": "Ilmen",
         "date": "2022-11-04T12:50:38.283Z",
         "score": 0
@@ -12322,7 +12142,7 @@
         "language": "eng",
         "definition": "▯ is a camel.",
         "notes": "",
-        "gloss": "",
+        "gloss": "camel",
         "author": "Ilmen",
         "date": "2022-11-09T19:54:31.630Z",
         "score": 0
@@ -12352,7 +12172,7 @@
         "language": "eng",
         "definition": "▯ is a kilt.",
         "notes": "",
-        "gloss": "",
+        "gloss": "kilt",
         "author": "mimiaoganhaqpy",
         "date": "2022-11-30T05:56:39.478Z",
         "score": 0
@@ -12382,7 +12202,7 @@
         "language": "eng",
         "definition": "▯ is a red herring; ▯ causes ▯ to be distracted / avert their attention from ▯",
         "notes": "",
-        "gloss": "",
+        "gloss": "red herring",
         "author": "el",
         "date": "2022-11-30T22:39:43.247Z",
         "score": 0
@@ -12412,7 +12232,7 @@
         "language": "eng",
         "definition": "▯ is Yule",
         "notes": "",
-        "gloss": "",
+        "gloss": "Yule",
         "author": "salarua",
         "date": "2022-12-01T01:39:18.737Z",
         "score": 0
@@ -12442,7 +12262,7 @@
         "language": "eng",
         "definition": "▯ is Imbolc",
         "notes": "",
-        "gloss": "",
+        "gloss": "Imbolc",
         "author": "salarua",
         "date": "2022-12-02T21:18:06.095Z",
         "score": 0
@@ -12472,7 +12292,7 @@
         "language": "eng",
         "definition": "▯ is Pesach/Passover",
         "notes": "",
-        "gloss": "",
+        "gloss": "Pesach",
         "author": "salarua",
         "date": "2022-12-02T21:26:28.876Z",
         "score": 0
@@ -12502,7 +12322,7 @@
         "language": "eng",
         "definition": "▯ is Beltane/May Day",
         "notes": "",
-        "gloss": "",
+        "gloss": "Beltane",
         "author": "salarua",
         "date": "2022-12-02T21:48:30.970Z",
         "score": 0
@@ -12532,7 +12352,7 @@
         "language": "eng",
         "definition": "▯ is Purim",
         "notes": "",
-        "gloss": "",
+        "gloss": "Purim",
         "author": "salarua",
         "date": "2022-12-02T21:48:38.882Z",
         "score": 0
@@ -12562,7 +12382,7 @@
         "language": "eng",
         "definition": "▯ is Lag BaOmer",
         "notes": "",
-        "gloss": "",
+        "gloss": "Lag BaOmer",
         "author": "salarua",
         "date": "2022-12-02T21:51:47.786Z",
         "score": 0
@@ -12622,7 +12442,7 @@
         "language": "eng",
         "definition": "▯ has been given ▯.",
         "notes": "",
-        "gloss": "",
+        "gloss": "have been given",
         "author": "uakci",
         "date": "2022-12-16T17:03:12.762Z",
         "score": 0
@@ -12652,7 +12472,7 @@
         "language": "eng",
         "definition": "▯ takes place in way/form [λ is (a rule of) grammar]; ▯ is grammatically correct",
         "notes": "",
-        "gloss": "",
+        "gloss": "grammatically correct",
         "author": "salarua",
         "date": "2022-12-19T23:56:32.138Z",
         "score": 0
@@ -12712,7 +12532,7 @@
         "language": "eng",
         "definition": "▯ is a quotation mark",
         "notes": "",
-        "gloss": "",
+        "gloss": "quotation mark",
         "author": "fagri",
         "date": "2023-01-06T07:07:48.265Z",
         "score": 0
@@ -12742,7 +12562,7 @@
         "language": "eng",
         "definition": "▯ is a subordination mark (from the Derani writing system)",
         "notes": "",
-        "gloss": "",
+        "gloss": "subordination mark",
         "author": "fagri",
         "date": "2023-01-06T07:10:01.650Z",
         "score": 0
@@ -12772,7 +12592,7 @@
         "language": "eng",
         "definition": "▯ is a declaration mark (from the Derani writing system)",
         "notes": "",
-        "gloss": "",
+        "gloss": "declaration mark",
         "author": "fagri",
         "date": "2023-01-06T07:11:18.422Z",
         "score": 0
@@ -12802,7 +12622,7 @@
         "language": "eng",
         "definition": "▯ is a question mark / interrogative mark",
         "notes": "",
-        "gloss": "",
+        "gloss": "question mark",
         "author": "fagri",
         "date": "2023-01-06T07:11:43.721Z",
         "score": 0
@@ -12832,7 +12652,7 @@
         "language": "eng",
         "definition": "▯ is a termination mark (the punctuation mark used to end non-declarative, non-interrogative sentences in the Derani writing system)",
         "notes": "",
-        "gloss": "",
+        "gloss": "termination mark",
         "author": "fagri",
         "date": "2023-01-06T07:12:19.062Z",
         "score": 0
@@ -12862,7 +12682,7 @@
         "language": "eng",
         "definition": "▯ is a cartouche / noun mark / anaphora mark (from the Derani writing system)",
         "notes": "",
-        "gloss": "",
+        "gloss": "cartouche",
         "author": "fagri",
         "date": "2023-01-06T07:15:24.155Z",
         "score": 0
@@ -12892,7 +12712,7 @@
         "language": "eng",
         "definition": "▯ is a null complement mark (from the Derani writing system)",
         "notes": "",
-        "gloss": "",
+        "gloss": "null complement mark",
         "author": "fagri",
         "date": "2023-01-06T07:15:45.047Z",
         "score": 0
@@ -12922,7 +12742,7 @@
         "language": "eng",
         "definition": "▯ is a falling diphthong mark (from the Derani writing system)",
         "notes": "",
-        "gloss": "",
+        "gloss": "falling diphthong mark",
         "author": "fagri",
         "date": "2023-01-06T07:16:39.537Z",
         "score": 0
@@ -12952,7 +12772,7 @@
         "language": "eng",
         "definition": "▯ is a prefix-separator mark (from the Derani writing system)",
         "notes": "",
-        "gloss": "",
+        "gloss": "prefix-separator mark",
         "author": "fagri",
         "date": "2023-01-06T07:18:25.446Z",
         "score": 0
@@ -12982,7 +12802,7 @@
         "language": "eng",
         "definition": "▯ is a hiatus mark (from the Derani writing system)",
         "notes": "",
-        "gloss": "",
+        "gloss": "hiatus mark",
         "author": "fagri",
         "date": "2023-01-06T07:19:09.930Z",
         "score": 0
@@ -13012,7 +12832,7 @@
         "language": "eng",
         "definition": "never wasn’t/didn’t; always X’d/have been X-ing",
         "notes": "",
-        "gloss": "",
+        "gloss": "always did",
         "author": "uakci",
         "date": "2023-01-11T22:22:41.762Z",
         "score": 0
@@ -13042,7 +12862,7 @@
         "language": "eng",
         "definition": "never won’t (be); will X/be X-ing forever",
         "notes": "",
-        "gloss": "",
+        "gloss": "forever will",
         "author": "uakci",
         "date": "2023-01-11T22:30:13.495Z",
         "score": 0
@@ -13072,7 +12892,7 @@
         "language": "eng",
         "definition": "never wasn’t, isn’t, or won’t; have always X’d/been X-ing, X-es/is X-ing, and will forever X/be X-ing",
         "notes": "",
-        "gloss": "",
+        "gloss": "always",
         "author": "uakci",
         "date": "2023-01-11T22:31:56.562Z",
         "score": 0
@@ -13102,7 +12922,7 @@
         "language": "eng",
         "definition": "▯ annoys/irritates/bothers ▯.",
         "notes": "",
-        "gloss": "",
+        "gloss": "annoy",
         "author": "mimiaoganhaqpy",
         "date": "2023-01-13T06:08:28.124Z",
         "score": 0
@@ -13252,7 +13072,7 @@
         "language": "eng",
         "definition": "it's Greek to me",
         "notes": "",
-        "gloss": "",
+        "gloss": "Greek to me",
         "author": "salarua",
         "date": "2023-02-12T22:22:10.431Z",
         "score": 0
@@ -13282,7 +13102,7 @@
         "language": "eng",
         "definition": "▯ is Ira, the residence of gods in Toaq mythology.",
         "notes": "",
-        "gloss": "",
+        "gloss": "Ira",
         "author": "jiqci",
         "date": "2023-03-11T14:47:40.583Z",
         "score": 0
@@ -13312,7 +13132,7 @@
         "language": "eng",
         "definition": "▯ makes ▯ public.",
         "notes": "",
-        "gloss": "",
+        "gloss": "make public",
         "author": "Laqme",
         "date": "2023-03-16T16:21:49.934Z",
         "score": 0
@@ -13342,7 +13162,7 @@
         "language": "eng",
         "definition": "▯ is in Toaq.",
         "notes": "",
-        "gloss": "",
+        "gloss": "in Toaq",
         "author": "robintown",
         "date": "2023-03-22T15:07:17.623Z",
         "score": 0
@@ -13372,7 +13192,7 @@
         "language": "eng",
         "definition": "▯ is two-dimensional.",
         "notes": "",
-        "gloss": "",
+        "gloss": "two-dimensional",
         "author": "robintown",
         "date": "2023-03-22T15:08:16.056Z",
         "score": 0
@@ -13402,7 +13222,7 @@
         "language": "eng",
         "definition": "▯ is three-dimensional.",
         "notes": "",
-        "gloss": "",
+        "gloss": "three-dimensional",
         "author": "robintown",
         "date": "2023-03-22T15:08:37.147Z",
         "score": 0
@@ -13432,7 +13252,7 @@
         "language": "eng",
         "definition": "▯ is four-dimensional.",
         "notes": "",
-        "gloss": "",
+        "gloss": "four-dimensional",
         "author": "robintown",
         "date": "2023-03-22T15:08:56.606Z",
         "score": 0
@@ -13462,7 +13282,7 @@
         "language": "eng",
         "definition": "▯ is hazy/foggy/muddled/elusive.",
         "notes": "",
-        "gloss": "",
+        "gloss": "hazy",
         "author": "robintown",
         "date": "2023-03-22T15:09:37.833Z",
         "score": 0
@@ -13492,7 +13312,7 @@
         "language": "eng",
         "definition": "▯ is a men's room",
         "notes": "",
-        "gloss": "",
+        "gloss": "men's room",
         "author": "fagri",
         "date": "2023-04-04T16:59:23.811Z",
         "score": 0
@@ -13522,7 +13342,7 @@
         "language": "eng",
         "definition": "▯ is a women's room",
         "notes": "",
-        "gloss": "",
+        "gloss": "women's room",
         "author": "fagri",
         "date": "2023-04-04T17:00:27.743Z",
         "score": 0
@@ -13552,7 +13372,7 @@
         "language": "eng",
         "definition": "▯ is a gender-neutral restroom",
         "notes": "",
-        "gloss": "",
+        "gloss": "gender-neutral restroom",
         "author": "fagri",
         "date": "2023-04-04T17:02:05.405Z",
         "score": 0
@@ -13582,7 +13402,7 @@
         "language": "eng",
         "definition": "used for deriving the verb most commonly associated with a given stem",
         "notes": "",
-        "gloss": "",
+        "gloss": "verb of",
         "author": "Hoemai",
         "date": "2023-04-07T16:33:24.932Z",
         "score": 0
@@ -13612,7 +13432,7 @@
         "language": "eng",
         "definition": "▯ is a Pride Month (i.e., a June)",
         "notes": "",
-        "gloss": "",
+        "gloss": "Pride Month",
         "author": "fagri",
         "date": "2023-06-01T22:14:43.924Z",
         "score": 0
@@ -13642,7 +13462,7 @@
         "language": "eng",
         "definition": "forms descriptions of sexualities/gender identities",
         "notes": "",
-        "gloss": "",
+        "gloss": "identity suffix",
         "author": "uakci",
         "date": "2023-06-08T07:39:43.219Z",
         "score": 0
@@ -13672,7 +13492,7 @@
         "language": "eng",
         "definition": "in parallel to a **- dı** word, forms a verb of an arbitrary frame describing the act inherent to the identity described by that word",
         "notes": "",
-        "gloss": "",
+        "gloss": "identity act",
         "author": "uakci",
         "date": "2023-06-08T07:41:47.520Z",
         "score": 0
@@ -13702,7 +13522,7 @@
         "language": "eng",
         "definition": "forms names for families (zoology: -idae, botany: -aceae)",
         "notes": "",
-        "gloss": "",
+        "gloss": "family suffix",
         "author": "jiqci",
         "date": "2023-07-05T14:14:21.737Z",
         "score": 0
@@ -13732,7 +13552,7 @@
         "language": "eng",
         "definition": "forms names of orders (botany: -ales, zoology: -iformes)",
         "notes": "",
-        "gloss": "",
+        "gloss": "order suffix",
         "author": "jiqci",
         "date": "2023-08-08T11:47:59.868Z",
         "score": 0
@@ -13792,7 +13612,7 @@
         "language": "eng",
         "definition": "▯ undergoes rapid unsheduled disassembly.",
         "notes": "",
-        "gloss": "",
+        "gloss": "rapid disassembly",
         "author": "jiqci",
         "date": "2023-08-29T17:01:36.383Z",
         "score": 0
@@ -13852,7 +13672,7 @@
         "language": "eng",
         "definition": "▯ writes F in the chat.",
         "notes": "",
-        "gloss": "",
+        "gloss": "write F in chat",
         "author": "jiqci",
         "date": "2023-10-17T14:57:23.509Z",
         "score": 0
@@ -13882,7 +13702,7 @@
         "language": "eng",
         "definition": "cycle of X",
         "notes": "",
-        "gloss": "",
+        "gloss": "cycle of",
         "author": "uakci",
         "date": "2023-10-31T21:13:50.535Z",
         "score": 0
@@ -13942,7 +13762,7 @@
         "language": "eng",
         "definition": "▯ is Lexember (conlanging event where participants add at least one word to their conlangs for each day of December).",
         "notes": "",
-        "gloss": "",
+        "gloss": "Lexember",
         "author": "jiqci",
         "date": "2023-11-01T21:57:54.318Z",
         "score": 0
@@ -13972,7 +13792,7 @@
         "language": "eng",
         "definition": "textspeak for **kûı hí raı** (why)",
         "notes": "",
-        "gloss": "",
+        "gloss": "why",
         "author": "Laqme",
         "date": "2023-11-02T09:04:13.136Z",
         "score": 0
@@ -14002,7 +13822,7 @@
         "language": "eng",
         "definition": "nominalizer (akin to **- ma**) for liquids",
         "notes": "",
-        "gloss": "",
+        "gloss": "liquid nominalizer",
         "author": "uakci",
         "date": "2023-11-03T18:45:35.452Z",
         "score": 0
@@ -14032,7 +13852,7 @@
         "language": "eng",
         "definition": "textspeak for **kûı ꝡä** (because)",
         "notes": "",
-        "gloss": "",
+        "gloss": "because",
         "author": "Laqme",
         "date": "2023-11-04T23:55:00.927Z",
         "score": 0
@@ -14062,7 +13882,7 @@
         "language": "eng",
         "definition": "textspeak for **duasho râo níchaq jí** (today I learned)",
         "notes": "",
-        "gloss": "",
+        "gloss": "TIL",
         "author": "Laqme",
         "date": "2023-11-04T23:58:23.599Z",
         "score": 0
@@ -14092,7 +13912,7 @@
         "language": "eng",
         "definition": "Rules are rules.",
         "notes": "",
-        "gloss": "",
+        "gloss": "rules are rules",
         "author": "robintown",
         "date": "2023-11-10T03:22:46.856Z",
         "score": 0
@@ -14122,7 +13942,7 @@
         "language": "eng",
         "definition": "textspeak for **châ hí raı** (how)",
         "notes": "",
-        "gloss": "",
+        "gloss": "how",
         "author": "Laqme",
         "date": "2023-11-15T11:29:20.104Z",
         "score": 0
@@ -14136,10 +13956,10 @@
     "is_official": false,
     "officialized": false,
     "type": "predicate",
-    "frame": "",
-    "distribution": "",
-    "pronominal_class": "",
-    "subject": "",
+    "frame": "1x",
+    "distribution": "d",
+    "pronominal_class": "hoq",
+    "subject": "proposition",
     "examples": [],
     "etymology": "",
     "etymological_notes": "",
@@ -14152,7 +13972,7 @@
         "language": "eng",
         "definition": "It's hard to endure / wearying / tiring / grueling to satisfy property ▯.",
         "notes": "",
-        "gloss": "",
+        "gloss": "grueling",
         "author": "Laqme",
         "date": "2023-11-26T15:27:36.680Z",
         "score": 0
@@ -14166,10 +13986,10 @@
     "is_official": false,
     "officialized": false,
     "type": "predicate",
-    "frame": "",
-    "distribution": "",
-    "pronominal_class": "",
-    "subject": "",
+    "frame": "1x",
+    "distribution": "d",
+    "pronominal_class": "hoq",
+    "subject": "proposition",
     "examples": [],
     "etymology": "",
     "etymological_notes": "",
@@ -14182,7 +14002,7 @@
         "language": "eng",
         "definition": "It's tempting / hard to resist / hard to keep oneself from satisfying property ▯.",
         "notes": "",
-        "gloss": "",
+        "gloss": "tempting",
         "author": "Laqme",
         "date": "2023-11-26T15:28:23.551Z",
         "score": 0
@@ -14212,7 +14032,7 @@
         "language": "eng",
         "definition": "▯ is hard to understand.",
         "notes": "",
-        "gloss": "",
+        "gloss": "hard to understand",
         "author": "Laqme",
         "date": "2023-11-26T15:30:04.152Z",
         "score": 0
@@ -14242,7 +14062,7 @@
         "language": "eng",
         "definition": "▯ is easy to understand.",
         "notes": "",
-        "gloss": "",
+        "gloss": "easy to understand",
         "author": "Laqme",
         "date": "2023-11-26T15:30:17.442Z",
         "score": 0
@@ -14302,7 +14122,7 @@
         "language": "eng",
         "definition": "▯ hides ▯.",
         "notes": "",
-        "gloss": "",
+        "gloss": "hide",
         "author": "Laqme",
         "date": "2023-12-12T02:29:47.705Z",
         "score": 0
@@ -14362,7 +14182,7 @@
         "language": "eng",
         "definition": "primarily, predominantly, mainly, chiefly, overwhelmingly, as a majority (of cases / of concern)",
         "notes": "",
-        "gloss": "",
+        "gloss": "mainly",
         "author": "uakci",
         "date": "2024-01-07T08:27:29.594Z",
         "score": 0
@@ -14422,7 +14242,7 @@
         "language": "eng",
         "definition": "▯ leaves ▯ in its place at ▯.",
         "notes": "",
-        "gloss": "",
+        "gloss": "leave in place",
         "author": "Laqme",
         "date": "2024-04-25T08:02:01.518Z",
         "score": 0
@@ -14452,7 +14272,7 @@
         "language": "eng",
         "definition": "▯ lets/leaves ▯ to do ▯ (doesn't disturb them).",
         "notes": "",
-        "gloss": "",
+        "gloss": "let do",
         "author": "Laqme",
         "date": "2024-04-26T11:03:44.307Z",
         "score": 0
@@ -14482,7 +14302,7 @@
         "language": "eng",
         "definition": "abbreviation for **rú lího nu**, \"and so on\", \"etc.\"",
         "notes": "",
-        "gloss": "",
+        "gloss": "etc",
         "author": "Laqme",
         "date": "2024-04-26T15:44:45.156Z",
         "score": 0
@@ -14542,39 +14362,9 @@
         "language": "eng",
         "definition": "▯ is difficult to do.",
         "notes": "",
-        "gloss": "",
+        "gloss": "difficult",
         "author": "Laqme",
         "date": "2024-05-08T10:52:13.778Z",
-        "score": 0
-      }
-    ]
-  },
-  {
-    "toaq": "ıloqmas",
-    "discriminator": "",
-    "is_a_lemma": false,
-    "is_official": false,
-    "officialized": false,
-    "type": "predicate",
-    "frame": "",
-    "distribution": "",
-    "pronominal_class": "",
-    "subject": "",
-    "examples": [],
-    "etymology": "",
-    "etymological_notes": "Elon Musk",
-    "sememe": "",
-    "synonyms": [],
-    "definition_type": "informal",
-    "translations": [
-      {
-        "id": "7F7GK4udk",
-        "language": "eng",
-        "definition": "▯ is an idiot. (mildly rude)",
-        "notes": "",
-        "gloss": "",
-        "author": "mimiaoganhaqpy",
-        "date": "2024-05-10T14:34:54.596Z",
         "score": 0
       }
     ]
@@ -14602,7 +14392,7 @@
         "language": "eng",
         "definition": "the Toaq Discord server",
         "notes": "",
-        "gloss": "",
+        "gloss": "Toaq Discord",
         "author": "Laqme",
         "date": "2024-05-15T15:12:25.235Z",
         "score": 0
@@ -14632,7 +14422,7 @@
         "language": "eng",
         "definition": "▯ does too little too late (\"adds spices to breadcrumbs\").",
         "notes": "",
-        "gloss": "",
+        "gloss": "do too little too late",
         "author": "Laqme",
         "date": "2024-05-22T01:33:03.248Z",
         "score": 0
@@ -14662,7 +14452,7 @@
         "language": "eng",
         "definition": "▯ is very lonely / socially starved (\"longs to meet (even) butterflies\").",
         "notes": "",
-        "gloss": "",
+        "gloss": "very lonely",
         "author": "Laqme",
         "date": "2024-05-22T01:33:19.434Z",
         "score": 0
@@ -14692,7 +14482,7 @@
         "language": "eng",
         "definition": "▯ does meaningless or redundant work (\"alphabetizes dictionaries\").",
         "notes": "",
-        "gloss": "",
+        "gloss": "pointless work",
         "author": "Laqme",
         "date": "2024-05-22T01:33:37.510Z",
         "score": 0
@@ -14722,7 +14512,7 @@
         "language": "eng",
         "definition": "▯ feels fantastic / very happy (\"sits on rainbows\").",
         "notes": "",
-        "gloss": "",
+        "gloss": "feel fantastic",
         "author": "Laqme",
         "date": "2024-05-22T01:33:54.966Z",
         "score": 0
@@ -14752,7 +14542,7 @@
         "language": "eng",
         "definition": "▯ reinvents the wheel (\"invents the number 11\").",
         "notes": "",
-        "gloss": "",
+        "gloss": "reinvent the wheel",
         "author": "Laqme",
         "date": "2024-05-22T01:34:37.356Z",
         "score": 0
@@ -14782,7 +14572,7 @@
         "language": "eng",
         "definition": "▯ spends idle time / does nothing (\"ponders cats\").",
         "notes": "",
-        "gloss": "",
+        "gloss": "spend idle time",
         "author": "Laqme",
         "date": "2024-05-22T01:34:52.244Z",
         "score": 0
@@ -14812,7 +14602,7 @@
         "language": "eng",
         "definition": "There is always a silver lining.",
         "notes": "",
-        "gloss": "",
+        "gloss": "silver lining",
         "author": "jiqci",
         "date": "2024-06-12T17:32:55.474Z",
         "score": 0
@@ -14872,7 +14662,7 @@
         "language": "eng",
         "definition": "▯ is very far away from here (\"further than the sky\").",
         "notes": "",
-        "gloss": "",
+        "gloss": "very far away from here",
         "author": "jiqci",
         "date": "2024-06-21T19:54:31.489Z",
         "score": 0
@@ -14902,7 +14692,7 @@
         "language": "eng",
         "definition": "because",
         "notes": "",
-        "gloss": "",
+        "gloss": "because",
         "author": "robintown",
         "date": "2024-06-28T02:35:35.059Z",
         "score": 0
@@ -14932,7 +14722,7 @@
         "language": "eng",
         "definition": "and (happening together)",
         "notes": "",
-        "gloss": "",
+        "gloss": "and together",
         "author": "Laqme",
         "date": "2024-06-28T14:02:44.509Z",
         "score": 0
@@ -14962,7 +14752,7 @@
         "language": "eng",
         "definition": "after",
         "notes": "",
-        "gloss": "",
+        "gloss": "after",
         "author": "Laqme",
         "date": "2024-06-28T14:03:46.932Z",
         "score": 0
@@ -14992,7 +14782,7 @@
         "language": "eng",
         "definition": "before",
         "notes": "",
-        "gloss": "",
+        "gloss": "before",
         "author": "Laqme",
         "date": "2024-06-28T14:04:16.900Z",
         "score": 0
@@ -15022,7 +14812,7 @@
         "language": "eng",
         "definition": "▯ happening reminds ▯ of ▯.",
         "notes": "",
-        "gloss": "",
+        "gloss": "remind",
         "author": "Laqme",
         "date": "2024-07-08T21:45:19.590Z",
         "score": 0
@@ -15052,7 +14842,7 @@
         "language": "eng",
         "definition": "textspeak for **nạ́kuı** ('because' as a conjunction)",
         "notes": "",
-        "gloss": "",
+        "gloss": "because",
         "author": "evie",
         "date": "2024-07-09T04:54:31.402Z",
         "score": 0
@@ -15082,39 +14872,9 @@
         "language": "eng",
         "definition": "▯ opens their eyes",
         "notes": "",
-        "gloss": "",
+        "gloss": "open their eyes",
         "author": "seaqtaq",
         "date": "2024-07-10T05:53:04.627Z",
-        "score": 0
-      }
-    ]
-  },
-  {
-    "toaq": "cheo heo tıola",
-    "discriminator": "",
-    "is_a_lemma": false,
-    "is_official": false,
-    "officialized": false,
-    "type": "predicate",
-    "frame": "",
-    "distribution": "",
-    "pronominal_class": "",
-    "subject": "",
-    "examples": [],
-    "etymology": "",
-    "etymological_notes": "",
-    "sememe": "",
-    "synonyms": [],
-    "definition_type": "informal",
-    "translations": [
-      {
-        "id": "9KFRWWFCp",
-        "language": "eng",
-        "definition": "▯ vary in how much they satisfy property ▯",
-        "notes": "",
-        "gloss": "",
-        "author": "seaqtaq",
-        "date": "2024-07-10T20:33:37.501Z",
         "score": 0
       }
     ]
@@ -15142,7 +14902,7 @@
         "language": "eng",
         "definition": "▯ bumps into, accidentally collides with ▯.",
         "notes": "",
-        "gloss": "",
+        "gloss": "bump into",
         "author": "Laqme",
         "date": "2024-07-15T12:39:16.481Z",
         "score": 0
@@ -15172,7 +14932,7 @@
         "language": "eng",
         "definition": "textspeak for **kûı** **hífaq** **raı** (why the fuck)",
         "notes": "",
-        "gloss": "",
+        "gloss": "why the fuck",
         "author": "evie",
         "date": "2024-07-19T05:36:10.840Z",
         "score": 0
@@ -15202,7 +14962,7 @@
         "language": "eng",
         "definition": "(fork of #xRfwp9-kH) ▯ is the Big Gay.",
         "notes": "",
-        "gloss": "",
+        "gloss": "Big Gay",
         "author": "jiqci",
         "date": "2024-07-21T03:14:36.730Z",
         "score": 0
@@ -15412,7 +15172,7 @@
         "language": "eng",
         "definition": "\"Good luck!\"",
         "notes": "",
-        "gloss": "",
+        "gloss": "good luck",
         "author": "Snow",
         "date": "2024-08-31T07:04:23.145Z",
         "score": 0
@@ -15442,7 +15202,7 @@
         "language": "eng",
         "definition": "textspeak for **râo hí raı** (\"when?\")",
         "notes": "",
-        "gloss": "",
+        "gloss": "when",
         "author": "evie",
         "date": "2024-09-01T00:35:53.110Z",
         "score": 0
@@ -15472,7 +15232,7 @@
         "language": "eng",
         "definition": "By the time X happens, Y has already happened",
         "notes": "",
-        "gloss": "",
+        "gloss": "by the time",
         "author": "seaqtaq",
         "date": "2024-09-01T09:38:29.058Z",
         "score": 0
@@ -15502,7 +15262,7 @@
         "language": "eng",
         "definition": "At the time of X happening, Y is still happening",
         "notes": "",
-        "gloss": "",
+        "gloss": "at the time still",
         "author": "seaqtaq",
         "date": "2024-09-01T09:40:00.137Z",
         "score": 0
@@ -15532,7 +15292,7 @@
         "language": "eng",
         "definition": "At the time of X happening, Y is about to happen",
         "notes": "",
-        "gloss": "",
+        "gloss": "at the time about to",
         "author": "seaqtaq",
         "date": "2024-09-01T09:42:43.248Z",
         "score": 0
@@ -15562,7 +15322,7 @@
         "language": "eng",
         "definition": "At the time of X happening, Y has happened",
         "notes": "",
-        "gloss": "",
+        "gloss": "at the time had",
         "author": "seaqtaq",
         "date": "2024-09-01T09:43:41.447Z",
         "score": 0
@@ -15592,7 +15352,7 @@
         "language": "eng",
         "definition": "At the time of X happening, Y is just about to happen",
         "notes": "",
-        "gloss": "",
+        "gloss": "at the time just about to",
         "author": "seaqtaq",
         "date": "2024-09-01T09:47:26.725Z",
         "score": 0
@@ -15622,7 +15382,7 @@
         "language": "eng",
         "definition": "At the time of X happening, Y had just happened",
         "notes": "",
-        "gloss": "",
+        "gloss": "at the time just had",
         "author": "seaqtaq",
         "date": "2024-09-01T09:47:44.611Z",
         "score": 0
@@ -15682,7 +15442,7 @@
         "language": "eng",
         "definition": "Simple Focus",
         "notes": "",
-        "gloss": "",
+        "gloss": "Simple Focus",
         "author": "Laqme",
         "date": "2024-09-26T00:10:40.671Z",
         "score": 0
@@ -15712,7 +15472,7 @@
         "language": "eng",
         "definition": "Clause Reform",
         "notes": "",
-        "gloss": "",
+        "gloss": "Clause Reform",
         "author": "Laqme",
         "date": "2024-09-26T00:13:36.610Z",
         "score": 0
@@ -15742,7 +15502,7 @@
         "language": "eng",
         "definition": "Loekıa Numbers",
         "notes": "",
-        "gloss": "",
+        "gloss": "Loekia Numbers",
         "author": "Laqme",
         "date": "2024-09-26T00:14:09.484Z",
         "score": 0
@@ -15772,7 +15532,7 @@
         "language": "eng",
         "definition": "Derani diphthong reform",
         "notes": "",
-        "gloss": "",
+        "gloss": "Derani reform",
         "author": "Laqme",
         "date": "2024-09-26T00:15:55.162Z",
         "score": 0
@@ -15802,7 +15562,7 @@
         "language": "eng",
         "definition": "Strict Polarity",
         "notes": "",
-        "gloss": "",
+        "gloss": "Strict Polarity",
         "author": "Laqme",
         "date": "2024-09-26T00:19:44.496Z",
         "score": 0
@@ -15832,7 +15592,7 @@
         "language": "eng",
         "definition": "the Toaq Delta reference grammar",
         "notes": "",
-        "gloss": "",
+        "gloss": "Delta grammar",
         "author": "Laqme",
         "date": "2024-09-26T00:34:39.903Z",
         "score": 0
@@ -15862,7 +15622,7 @@
         "language": "eng",
         "definition": "No Scope Creep",
         "notes": "",
-        "gloss": "",
+        "gloss": "No Scope Creep",
         "author": "Laqme",
         "date": "2024-09-27T13:30:19.884Z",
         "score": 0
@@ -15892,7 +15652,7 @@
         "language": "eng",
         "definition": "you-know-who",
         "notes": "",
-        "gloss": "",
+        "gloss": "you-know-who",
         "author": "jiqci",
         "date": "2024-10-14T20:03:04.998Z",
         "score": 0
@@ -15952,7 +15712,7 @@
         "language": "eng",
         "definition": "\"causing\"",
         "notes": "",
-        "gloss": "",
+        "gloss": "causing",
         "author": "Laqme",
         "date": "2024-10-24T17:25:56.958Z",
         "score": 0
@@ -15982,7 +15742,7 @@
         "language": "eng",
         "definition": "'preventing'",
         "notes": "",
-        "gloss": "",
+        "gloss": "preventing",
         "author": "Laqme",
         "date": "2024-10-25T11:59:24.428Z",
         "score": 0
@@ -16012,7 +15772,7 @@
         "language": "eng",
         "definition": "'entailing', '⊧', logical consequence",
         "notes": "",
-        "gloss": "",
+        "gloss": "entailing",
         "author": "Laqme",
         "date": "2024-10-25T12:03:12.974Z",
         "score": 0
@@ -16042,7 +15802,7 @@
         "language": "eng",
         "definition": "\"caused by\"",
         "notes": "",
-        "gloss": "",
+        "gloss": "caused by",
         "author": "Laqme",
         "date": "2024-10-25T12:17:31.974Z",
         "score": 0
@@ -16162,7 +15922,7 @@
         "language": "eng",
         "definition": "▯ gets ready to satisfy property ▯",
         "notes": "",
-        "gloss": "",
+        "gloss": "get ready",
         "author": "seaqtaq",
         "date": "2024-11-05T00:32:57.355Z",
         "score": 0
@@ -16222,7 +15982,7 @@
         "language": "eng",
         "definition": "textspeak for **foa súq hí?** (how are you?)",
         "notes": "",
-        "gloss": "",
+        "gloss": "how are you",
         "author": "evie",
         "date": "2024-11-11T01:54:12.516Z",
         "score": 0
@@ -16266,10 +16026,10 @@
     "is_official": false,
     "officialized": false,
     "type": "predicate",
-    "frame": "",
-    "distribution": "",
-    "pronominal_class": "",
-    "subject": "",
+    "frame": "c",
+    "distribution": "d",
+    "pronominal_class": "maq",
+    "subject": "individual",
     "examples": [],
     "etymology": "",
     "etymological_notes": "",
@@ -16342,7 +16102,7 @@
         "language": "eng",
         "definition": "Lake Superior",
         "notes": "",
-        "gloss": "",
+        "gloss": "Lake Superior",
         "author": "jiqci",
         "date": "2024-12-18T20:16:06.960Z",
         "score": 0
@@ -16402,7 +16162,7 @@
         "language": "eng",
         "definition": "Salt Lake City",
         "notes": "",
-        "gloss": "",
+        "gloss": "Salt Lake City",
         "author": "jiqci",
         "date": "2024-12-20T06:45:35.402Z",
         "score": 0
@@ -16432,7 +16192,7 @@
         "language": "eng",
         "definition": "textspeak for **jıaoꝡa** (omg, oh my god)",
         "notes": "",
-        "gloss": "",
+        "gloss": "oh my god",
         "author": "Laqme",
         "date": "2024-12-21T20:04:30.373Z",
         "score": 0
@@ -16492,7 +16252,7 @@
         "language": "eng",
         "definition": "▯ is the Polish-Lithuanian Commonwealth.",
         "notes": "",
-        "gloss": "",
+        "gloss": "Commonwealth",
         "author": "jiqci",
         "date": "2025-01-12T15:08:19.363Z",
         "score": 0
@@ -16522,7 +16282,7 @@
         "language": "eng",
         "definition": "xnopyt",
         "notes": "",
-        "gloss": "",
+        "gloss": "xnopyt",
         "author": "jiqci",
         "date": "2025-01-13T10:32:31.410Z",
         "score": 0
@@ -16552,7 +16312,7 @@
         "language": "eng",
         "definition": "(poetic) ▯ is the world in which we live.",
         "notes": "",
-        "gloss": "",
+        "gloss": "our world",
         "author": "mimiaoganhaqpy",
         "date": "2025-02-14T07:42:16.384Z",
         "score": 0
@@ -16582,7 +16342,7 @@
         "language": "eng",
         "definition": "textspeak for **bu moaq jí** (i don't remember)",
         "notes": "",
-        "gloss": "",
+        "gloss": "I don't remember",
         "author": "evie",
         "date": "2025-02-16T22:41:00.395Z",
         "score": 0
@@ -16612,7 +16372,7 @@
         "language": "eng",
         "definition": "the United States of America (full name)",
         "notes": "",
-        "gloss": "",
+        "gloss": "United States of America",
         "author": "jiqci",
         "date": "2025-03-01T22:53:39.374Z",
         "score": 0
@@ -16672,7 +16432,7 @@
         "language": "eng",
         "definition": "▯ writes ▯ using stenography.",
         "notes": "",
-        "gloss": "",
+        "gloss": "stenograph",
         "author": "Laqme",
         "date": "2025-03-30T23:31:06.840Z",
         "score": 0
@@ -16822,7 +16582,7 @@
         "language": "eng",
         "definition": "What time is it?",
         "notes": "",
-        "gloss": "",
+        "gloss": "what time",
         "author": "robintown",
         "date": "2025-04-24T21:54:23.550Z",
         "score": 0
@@ -16852,9 +16612,39 @@
         "language": "eng",
         "definition": "What day is it? What's the date?",
         "notes": "",
-        "gloss": "",
+        "gloss": "what day",
         "author": "robintown",
         "date": "2025-04-24T21:58:23.138Z",
+        "score": 0
+      }
+    ]
+  },
+  {
+    "toaq": "nhạ́ru",
+    "discriminator": "",
+    "is_a_lemma": false,
+    "is_official": false,
+    "officialized": false,
+    "type": "pronoun",
+    "frame": "",
+    "distribution": "",
+    "pronominal_class": "",
+    "subject": "",
+    "examples": [],
+    "etymology": "",
+    "etymological_notes": "",
+    "sememe": "",
+    "synonyms": [],
+    "definition_type": "informal",
+    "translations": [
+      {
+        "id": "RFzkjbQ1H",
+        "language": "eng",
+        "definition": "the connectand at the left-hand side of the current logical connection.",
+        "notes": "",
+        "gloss": "",
+        "author": "Ilmen",
+        "date": "2025-04-28T19:19:49.377Z",
         "score": 0
       }
     ]
@@ -16942,7 +16732,7 @@
         "language": "eng",
         "definition": "▯ solves / finds a solution to problem ▯ via divide and conquering; ▯ solves problem ▯ by breaking it down into subproblems",
         "notes": "",
-        "gloss": "",
+        "gloss": "divide and conquer",
         "author": "seaqtaq",
         "date": "2025-05-03T11:10:29.691Z",
         "score": 0
@@ -16972,7 +16762,7 @@
         "language": "eng",
         "definition": "▯ solves / finds a solution to problem ▯ by reducing or translating it into another problem whose solution is known",
         "notes": "",
-        "gloss": "",
+        "gloss": "reduce problem",
         "author": "seaqtaq",
         "date": "2025-05-03T11:10:49.462Z",
         "score": 0
@@ -17002,7 +16792,7 @@
         "language": "eng",
         "definition": "nowadays",
         "notes": "",
-        "gloss": "",
+        "gloss": "nowadays",
         "author": "Ilmen",
         "date": "2025-05-05T22:15:02.344Z",
         "score": 0
@@ -17032,7 +16822,7 @@
         "language": "eng",
         "definition": "▯ is crowned king/queen / ascends to the throne.",
         "notes": "",
-        "gloss": "",
+        "gloss": "crowned king",
         "author": "Laqme",
         "date": "2025-05-10T15:58:08.848Z",
         "score": 0
@@ -17062,7 +16852,7 @@
         "language": "eng",
         "definition": "▯ thinks on their place in the pyramid of suffering; ▯ comes to terms with the fact that they themselves, as well as virtually everyone that they know, benefit greatly from the collective suffering of everyone that the world deems lesser",
         "notes": "",
-        "gloss": "",
+        "gloss": "reflect on place",
         "author": "seaqtaq",
         "date": "2025-05-12T14:53:42.815Z",
         "score": 0
@@ -17182,7 +16972,7 @@
         "language": "eng",
         "definition": "True [boolean value]",
         "notes": "",
-        "gloss": "",
+        "gloss": "True",
         "author": "jiqci",
         "date": "2025-09-11T15:48:34.576Z",
         "score": 0
@@ -17212,7 +17002,7 @@
         "language": "eng",
         "definition": "False [boolean value]",
         "notes": "",
-        "gloss": "",
+        "gloss": "False",
         "author": "jiqci",
         "date": "2025-09-11T15:48:55.312Z",
         "score": 0
@@ -17242,7 +17032,7 @@
         "language": "eng",
         "definition": "turn conjunction X into a pronoun denoting ‘the former X the latter’ (in some contextually appropriate sense)",
         "notes": "",
-        "gloss": "",
+        "gloss": "former.latter",
         "author": "uakci",
         "date": "2025-10-07T09:04:33.037Z",
         "score": 0
@@ -17302,7 +17092,7 @@
         "language": "eng",
         "definition": "on behalf of, representing",
         "notes": "",
-        "gloss": "",
+        "gloss": "on behalf of",
         "author": "evie",
         "date": "2025-11-08T06:18:17.386Z",
         "score": 0
@@ -17362,7 +17152,7 @@
         "language": "eng",
         "definition": "▯ indoctrinates, into belief system ▯, person ▯.",
         "notes": "",
-        "gloss": "",
+        "gloss": "indoctrinate",
         "author": "robintown",
         "date": "2025-12-14T23:12:09.940Z",
         "score": 0
@@ -17490,6 +17280,36 @@
     ]
   },
   {
+    "toaq": "cfnj",
+    "discriminator": "",
+    "is_a_lemma": false,
+    "is_official": false,
+    "officialized": false,
+    "type": "",
+    "frame": "",
+    "distribution": "",
+    "pronominal_class": "",
+    "subject": "",
+    "examples": [],
+    "etymology": "",
+    "etymological_notes": "",
+    "sememe": "",
+    "synonyms": [],
+    "definition_type": "informal",
+    "translations": [
+      {
+        "id": "dkeHg3j0s",
+        "language": "eng",
+        "definition": "abbreviation of **Ca feı ní jí** (this pisses me off,  ts pmo)",
+        "notes": "",
+        "gloss": "",
+        "author": "malu",
+        "date": "2026-10-11T03:34:51.100Z",
+        "score": 0
+      }
+    ]
+  },
+  {
     "toaq": "O(so)teraı",
     "discriminator": "1",
     "is_a_lemma": false,
@@ -17508,13 +17328,13 @@
     "definition_type": "informal",
     "translations": [
       {
-        "id": "GPtD3UVaSSmq",
+        "id": "sgG4hzNSdIm",
         "language": "eng",
         "definition": "▯ pertains to the culture of Austria – Republic of Austria.",
         "notes": "",
         "gloss": "",
         "author": "countries",
-        "date": "2026-10-04T08:30:55.719Z",
+        "date": "2026-11-23T17:32:38.319Z",
         "score": 0
       }
     ]
@@ -17538,13 +17358,13 @@
     "definition_type": "informal",
     "translations": [
       {
-        "id": "CbCcTmLy7uwk",
+        "id": "ZYbOxAJub3-",
         "language": "eng",
         "definition": "▯ is the country Austria – Republic of Austria.",
         "notes": "",
         "gloss": "",
         "author": "countries",
-        "date": "2026-10-04T08:30:55.721Z",
+        "date": "2026-11-23T17:32:38.321Z",
         "score": 0
       }
     ]
@@ -17568,13 +17388,13 @@
     "definition_type": "informal",
     "translations": [
       {
-        "id": "cKH_GuF3fTNi",
+        "id": "0TvoUwJn_3k",
         "language": "eng",
         "definition": "▯ pertains to the culture of North Korea → Korea, North.",
         "notes": "",
         "gloss": "",
         "author": "countries",
-        "date": "2026-10-04T08:30:55.988Z",
+        "date": "2026-11-23T17:32:38.996Z",
         "score": 0
       }
     ]
@@ -17598,13 +17418,13 @@
     "definition_type": "informal",
     "translations": [
       {
-        "id": "IpvlxR8YuW4z",
+        "id": "AD9IzyB72jO",
         "language": "eng",
         "definition": "▯ is the country North Korea → Korea, North.",
         "notes": "",
         "gloss": "",
         "author": "countries",
-        "date": "2026-10-04T08:30:55.990Z",
+        "date": "2026-11-23T17:32:39.000Z",
         "score": 0
       }
     ]
@@ -17628,13 +17448,13 @@
     "definition_type": "informal",
     "translations": [
       {
-        "id": "GRh2vNzted",
+        "id": "GU2__FsYNu1",
         "language": "eng",
         "definition": "▯ pertains to the culture of South Korea → Korea, South.",
         "notes": "",
         "gloss": "",
         "author": "countries",
-        "date": "2026-10-04T08:30:56.074Z",
+        "date": "2026-11-23T17:32:39.129Z",
         "score": 0
       }
     ]
@@ -17658,13 +17478,13 @@
     "definition_type": "informal",
     "translations": [
       {
-        "id": "cg3jDwR7dJ",
+        "id": "PRZSGhLFSmA",
         "language": "eng",
         "definition": "▯ is the country South Korea → Korea, South.",
         "notes": "",
         "gloss": "",
         "author": "countries",
-        "date": "2026-10-04T08:30:56.076Z",
+        "date": "2026-11-23T17:32:39.133Z",
         "score": 0
       }
     ]
